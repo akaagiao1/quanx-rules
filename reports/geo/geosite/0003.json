@@ -1,5 +1,85 @@
 [
   {
+    "path": "rules/geo/geosite/youtube@ads.list",
+    "rules": 1,
+    "sha256": "f7003e551a63b28d20f56c92a18587d7e41f41edf19e04b95d49d26e8e8220d0",
+    "source": "geo/geosite/youtube@ads.json",
+    "source_entries": 1,
+    "source_sha256": "836e1dbcbc21040e2c3567b1907b292fce1ef7195c68293c919876193289905e",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/youtube@cn.list",
+    "rules": 1,
+    "sha256": "ffe0a89895be0996cbe6e1d3bb95240144d7e097b073acb74423a16e33a28d3f",
+    "source": "geo/geosite/youtube@cn.json",
+    "source_entries": 1,
+    "source_sha256": "4156514d019e994a56b7de7397f6d0e9e604f37913e1066bc4ff04fe43fe5109",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/youzan.list",
+    "rules": 7,
+    "sha256": "c1059dd3797ed73bb28cd105099c03cb76159d415497d1762ec41ece5ad42d6c",
+    "source": "geo/geosite/youzan.json",
+    "source_entries": 7,
+    "source_sha256": "0bf93786615152a6570374ebe39a2fc39e9b3911f62a50c57d610aa2770a0cd6",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/yto-express.list",
+    "rules": 43,
+    "sha256": "e3e6488e687a3429699da62958ef44fb0f5e585ae9b6b0f72156905b92df441a",
+    "source": "geo/geosite/yto-express.json",
+    "source_entries": 43,
+    "source_sha256": "68b618fd41bdf9677a41fb97bcb32232b9d7122ebd4232c271abd94f1500183d",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/yuanbei.list",
+    "rules": 5,
+    "sha256": "c9026ec19b0510acafe858e43f8459f814616bac3843c434e074618bab06c396",
+    "source": "geo/geosite/yuanbei.json",
+    "source_entries": 5,
+    "source_sha256": "cc1bd599a3ab5a44b002c4619b16e1265d086b9a8e7b00b1a3fc2262e855fb89",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/yuanfudao.list",
+    "rules": 12,
+    "sha256": "90a1eed3cf8ec296b180e7c7e9bebd894364646c217e472f7d13b21b7d5de9b7",
+    "source": "geo/geosite/yuanfudao.json",
+    "source_entries": 12,
+    "source_sha256": "bcf5dc06f69369446abe95c8a2e31418fcb669575686108fd595a694faa454e5",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/yuewen.list",
+    "rules": 22,
+    "sha256": "c83ffed0d7bfb901a759733cb67c571bf0e3731a25ec2c4d189a3820f15a1583",
+    "source": "geo/geosite/yuewen.json",
+    "source_entries": 22,
+    "source_sha256": "3930009cfc4e4aadfa76e69bdd6a9546d8120c0787d206f79d20b07d44cf44fa",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/yuewen@!cn.list",
+    "rules": 1,
+    "sha256": "2907c336751c5d94320e2992f72aaa3bc587a2f4cf619a2dc801e2705fdec09d",
+    "source": "geo/geosite/yuewen@!cn.json",
+    "source_entries": 1,
+    "source_sha256": "bdfc33931e68faac56be80fa6202ed83670bbaab928f12399a18bcd2b7b30317",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
     "path": "rules/geo/geosite/yuketang.list",
     "rules": 2,
     "sha256": "48556c0bccc7f54f02e77033e74cdda22cc23983505c57c3c01e49e536d2aa69",
