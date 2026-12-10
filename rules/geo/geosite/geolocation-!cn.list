@@ -335,12 +335,9 @@ host,ntdofifreemobile-tgc.cdn.hinet.net,proxy
 host,ntdofifreepc-tgc.cdn.hinet.net,proxy
 host,ntdofifreetv-tgc.cdn.hinet.net,proxy
 host,ntdofifreevcpc-tgc.cdn.hinet.net,proxy
-host,ntp-b.nist.gov,proxy
-host,ntp-c.colorado.edu,proxy
-host,ntp-d.nist.gov,proxy
-host,ntp-wwv.nist.gov,proxy
 host,ntp.time.nl,proxy
 host,ntp.ubuntu.com,proxy
+host,ntp.ufe.cz,proxy
 host,ntp0.ntp-servers.net,proxy
 host,ntp1.ntp-servers.net,proxy
 host,ntp1.time.nl,proxy
@@ -537,6 +534,7 @@ host,static.siege-amazon.com,proxy
 host,statics-marketingsites-eas-ms-com.akamaized.net,proxy
 host,statics-marketingsites-eus-ms-com.akamaized.net,proxy
 host,statics-marketingsites-wcus-ms-com.akamaized.net,proxy
+host,stdtime.gov.hk,proxy
 host,steambroadcast.akamaized.net,proxy
 host,steamcdn-a.akamaihd.net,proxy
 host,steamcloudsweden.blob.core.windows.net,proxy
@@ -579,11 +577,16 @@ host,time-e-wwv.nist.gov,proxy
 host,time.apple.com,proxy
 host,time.asia.apple.com,proxy
 host,time.aws.com,proxy
+host,time.chu.nrc.ca,proxy
 host,time.cloudflare.com,proxy
 host,time.euro.apple.com,proxy
 host,time.facebook.com,proxy
 host,time.google.com,proxy
+host,time.hko.hk,proxy
 host,time.nist.gov,proxy
+host,time.nrc.ca,proxy
+host,time.smg.gov.mo,proxy
+host,time.ufe.cz,proxy
 host,time.windows.com,proxy
 host,time1.facebook.com,proxy
 host,time1.google.com,proxy
@@ -628,11 +631,7 @@ host,ubistatic7-a.akamaihd.net,proxy
 host,ubistatic8-a.akamaihd.net,proxy
 host,ubistatic9-a.akamaihd.net,proxy
 host,ulrichsweb.serialssolutions.com,proxy
-host,ut1-time.colorado.edu,proxy
 host,ut1-wwv.nist.gov,proxy
-host,utcnist.colorado.edu,proxy
-host,utcnist2.colorado.edu,proxy
-host,utcnist3.colorado.edu,proxy
 host,uts-api.itunes.apple.com,proxy
 host,ve-dash-uk-live.akamaized.net,proxy
 host,ve-uhd-push-uk-live.akamaized.net,proxy
@@ -17812,7 +17811,6 @@ host-suffix,ntp.se,proxy
 host-suffix,ntp.t.ring.gr.jp,proxy
 host-suffix,ntp.tohoku.ac.jp,proxy
 host-suffix,ntp.tut.ac.jp,proxy
-host-suffix,ntp.ufe.cz,proxy
 host-suffix,ntp0.ring.gr.jp,proxy
 host-suffix,ntp1.jst.mfeed.ad.jp,proxy
 host-suffix,ntp1.plala.or.jp,proxy
@@ -20027,6 +20025,8 @@ host-suffix,qwant.com,proxy
 host-suffix,qwant.de,proxy
 host-suffix,qwant.fr,proxy
 host-suffix,qwant.it,proxy
+host-suffix,qwen.ai,proxy
+host-suffix,qwenlm.ai,proxy
 host-suffix,qysg.cc,proxy
 host-suffix,qysg7.buzz,proxy
 host-suffix,qysg8.buzz,proxy
@@ -23232,7 +23232,6 @@ host-suffix,timdir.com,proxy
 host-suffix,time-messenger.ru,proxy
 host-suffix,time.com,proxy
 host-suffix,time.gov,proxy
-host-suffix,time.nrc.ca,proxy
 host-suffix,timefxapp.com,proxy
 host-suffix,timelinestoryteller.com,proxy
 host-suffix,timerbank.ru,proxy
