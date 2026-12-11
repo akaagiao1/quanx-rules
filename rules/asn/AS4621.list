@@ -1,7 +1,6 @@
 # Source: MetaCubeX/meta-rules-dat/sing/asn/AS4621.json
 # Unsupported entries: 0; see reports/
 ip-cidr,103.1.160.0/22,proxy
-ip-cidr,182.93.192.0/18,proxy
 ip-cidr,202.28.0.0/24,proxy
 ip-cidr,202.28.104.0/21,proxy
 ip-cidr,202.28.112.0/22,proxy
@@ -170,8 +169,16 @@ ip6-cidr,2001:3c8:2710::/44,proxy
 ip6-cidr,2001:3c8:2720::/43,proxy
 ip6-cidr,2001:3c8:2740::/42,proxy
 ip6-cidr,2001:3c8:2780::/41,proxy
-ip6-cidr,2001:3c8:2800::/39,proxy
+ip6-cidr,2001:3c8:2800::/45,proxy
+ip6-cidr,2001:3c8:2809::/48,proxy
 ip6-cidr,2001:3c8:280::/41,proxy
+ip6-cidr,2001:3c8:280a::/47,proxy
+ip6-cidr,2001:3c8:280c::/46,proxy
+ip6-cidr,2001:3c8:2810::/44,proxy
+ip6-cidr,2001:3c8:2820::/43,proxy
+ip6-cidr,2001:3c8:2840::/42,proxy
+ip6-cidr,2001:3c8:2880::/41,proxy
+ip6-cidr,2001:3c8:2900::/40,proxy
 ip6-cidr,2001:3c8:2a00::/46,proxy
 ip6-cidr,2001:3c8:2a04::/47,proxy
 ip6-cidr,2001:3c8:2a06::/48,proxy
@@ -242,7 +249,7 @@ ip6-cidr,2001:3c8:b000::/36,proxy
 ip6-cidr,2001:3c8:c000::/40,proxy
 ip6-cidr,2001:3c8:c100::/45,proxy
 ip6-cidr,2001:3c8:c108::/48,proxy
-ip6-cidr,2001:3c8:c10a::/47,proxy
+ip6-cidr,2001:3c8:c10b::/48,proxy
 ip6-cidr,2001:3c8:c10c::/46,proxy
 ip6-cidr,2001:3c8:c110::/44,proxy
 ip6-cidr,2001:3c8:c120::/43,proxy

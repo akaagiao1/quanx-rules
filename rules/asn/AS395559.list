@@ -1,6 +1,14 @@
 # Source: MetaCubeX/meta-rules-dat/sing/asn/AS395559.json
 # Unsupported entries: 0; see reports/
-ip-cidr,140.235.40.0/23,proxy
+ip-cidr,140.235.40.0/24,proxy
+ip-cidr,140.235.41.0/25,proxy
+ip-cidr,140.235.41.128/31,proxy
+ip-cidr,140.235.41.130/32,proxy
+ip-cidr,140.235.41.132/30,proxy
+ip-cidr,140.235.41.136/29,proxy
+ip-cidr,140.235.41.144/28,proxy
+ip-cidr,140.235.41.160/27,proxy
+ip-cidr,140.235.41.192/26,proxy
 ip-cidr,140.235.42.0/24,proxy
 ip-cidr,140.235.43.0/25,proxy
 ip-cidr,140.235.43.128/28,proxy
@@ -23,16 +31,7 @@ ip-cidr,192.69.137.128/25,proxy
 ip-cidr,192.69.137.64/27,proxy
 ip-cidr,192.69.137.96/29,proxy
 ip-cidr,192.69.138.0/23,proxy
-ip-cidr,199.188.116.0/23,proxy
-ip-cidr,199.188.118.0/26,proxy
-ip-cidr,199.188.118.128/25,proxy
-ip-cidr,199.188.118.64/28,proxy
-ip-cidr,199.188.118.80/29,proxy
-ip-cidr,199.188.118.88/30,proxy
-ip-cidr,199.188.118.92/31,proxy
-ip-cidr,199.188.118.94/32,proxy
-ip-cidr,199.188.118.96/27,proxy
-ip-cidr,199.188.119.0/24,proxy
+ip-cidr,199.188.116.0/22,proxy
 ip-cidr,203.24.247.0/24,proxy
 ip-cidr,66.187.196.0/24,proxy
 ip6-cidr,2605:b440::/32,proxy
