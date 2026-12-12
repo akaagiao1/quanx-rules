@@ -490,12 +490,22 @@
     "unsupported": []
   },
   {
+    "path": "rules/geo/geoip/cn-without-bgp.list",
+    "rules": 13417,
+    "sha256": "745a5334d90849e911a84adbf53c826704bd501a8d80efaa1e30c5896eb9b880",
+    "source": "geo/geoip/cn-without-bgp.json",
+    "source_entries": 13417,
+    "source_sha256": "cc1726ce9a8710d28d431a61be8cf7969d03b2581b2601f022e48c62e83bc919",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
     "path": "rules/geo/geoip/cn.list",
-    "rules": 5424,
-    "sha256": "c4dc86ddb195804d010c7f70163c5b58b332bbf4bd02e395f4a4cfe4e29b5091",
+    "rules": 5431,
+    "sha256": "a90f785a2df3b763e4a7e7cdd525e18b3066fabebf6ac74144d400f2528180c1",
     "source": "geo/geoip/cn.json",
-    "source_entries": 5424,
-    "source_sha256": "132ca880681a0a4cda100ddacc8e5f66977168de3148f156951d369be925de5b",
+    "source_entries": 5431,
+    "source_sha256": "ce2293cbbfcb6f17f6d9ae8a1422e4bb2788dddb8b895f3c5e048ab161dec9c5",
     "status": "supported",
     "unsupported": []
   },
@@ -2321,11 +2331,11 @@
   },
   {
     "path": "rules/geo/geoip/tor.list",
-    "rules": 761,
-    "sha256": "7f57a30e406a151146623c7ed98ad2b98861921a8169691bd26507f356c94b8f",
+    "rules": 752,
+    "sha256": "e1c4ddb05abdbaba06774a63e7d16093790fd303f18c10444b918e2ee862d46a",
     "source": "geo/geoip/tor.json",
-    "source_entries": 761,
-    "source_sha256": "43ac823ec69f353f4dec74fd8c2f408f1651176fee32807e441be0d54fbeac19",
+    "source_entries": 752,
+    "source_sha256": "176a82d40952902c50a38d0b9b7d3d6a429f637ab31f9b2cb92c0e22fd163b2e",
     "status": "supported",
     "unsupported": []
   },
