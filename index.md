@@ -1,6 +1,6 @@
 # Surge 全量分类目录
 
-上游快照：`45a96d80ce08dff8da0a4b8e3832ca5c6ebf0088`
+上游快照：`da68e20e112f8bc93760e2da4b9bb4021d347088`
 
 规则文件不含策略名；在配置的 `RULE-SET,URL,策略` 行指定策略。
 partial 表示含无法转换的域名正则；unsupported-only 和 empty 不提供空订阅。
