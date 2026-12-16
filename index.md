@@ -1,6 +1,6 @@
 # QuanX 全量分类目录
 
-上游快照：`417f5fadc68c7655c32f026d2b11526437eb3799`
+上游快照：`0c550900763f7c0992984a4e061a0cfc2fd58a99`
 
 所有文件默认策略为 `proxy`；订阅时用 `force-policy` 指定自己的策略组。
 partial 表示含无法转换的域名正则；unsupported-only 和 empty 不提供空订阅。
