@@ -1,11 +1,8 @@
 # Source: MetaCubeX/meta-rules-dat/sing/asn/AS36530.json
 # Unsupported entries: 0; see reports/
-ip-cidr,151.241.129.0/24,proxy
+ip-cidr,151.241.128.0/22,proxy
 ip-cidr,151.247.244.0/24,proxy
-ip-cidr,156.9.160.0/24,proxy
 ip-cidr,178.94.11.0/24,proxy
-ip-cidr,187.5.4.0/24,proxy
-ip-cidr,200.180.161.0/24,proxy
 ip-cidr,200.180.164.0/23,proxy
 ip-cidr,202.155.152.0/24,proxy
 ip-cidr,202.155.154.0/23,proxy
@@ -20,9 +17,7 @@ ip6-cidr,2602:f864:221::/48,proxy
 ip6-cidr,2602:f864:223::/48,proxy
 ip6-cidr,2602:f864:224::/47,proxy
 ip6-cidr,2602:f864:226::/48,proxy
-ip6-cidr,2602:f864:228::/46,proxy
-ip6-cidr,2602:f864:22c::/47,proxy
-ip6-cidr,2602:f864:22f::/48,proxy
+ip6-cidr,2602:f864:228::/45,proxy
 ip6-cidr,2602:f864:242::/48,proxy
 ip6-cidr,2602:f864:300::/44,proxy
 ip6-cidr,2602:f864:a01::/48,proxy

@@ -27,7 +27,11 @@ ip-cidr,117.102.7.0/24,proxy
 ip-cidr,117.102.8.0/23,proxy
 ip-cidr,203.81.230.0/24,proxy
 ip-cidr,203.81.239.0/24,proxy
-ip6-cidr,2406:7000:26::/47,proxy
+ip6-cidr,2406:7000:10::/45,proxy
+ip6-cidr,2406:7000:18::/47,proxy
+ip6-cidr,2406:7000:1a::/48,proxy
+ip6-cidr,2406:7000:1c::/46,proxy
+ip6-cidr,2406:7000:20::/45,proxy
 ip6-cidr,2406:7000:28::/46,proxy
 ip6-cidr,2406:7000:2c::/48,proxy
 ip6-cidr,2406:7000:2e::/47,proxy
@@ -40,3 +44,4 @@ ip6-cidr,2406:7000:48::/47,proxy
 ip6-cidr,2406:7000:4a::/48,proxy
 ip6-cidr,2406:7000:4c::/46,proxy
 ip6-cidr,2406:7000:50::/48,proxy
+ip6-cidr,2406:7000::/44,proxy

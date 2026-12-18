@@ -1,5 +1,6 @@
 # Source: MetaCubeX/meta-rules-dat/sing/asn/AS210312.json
 # Unsupported entries: 0; see reports/
+ip-cidr,147.189.218.0/24,proxy
 ip6-cidr,2a0d:3dc1:71ff::/48,proxy
 ip6-cidr,2a0d:3dc1:7200::/48,proxy
 ip6-cidr,2a0d:3dc1:7207::/48,proxy
@@ -7,7 +8,11 @@ ip6-cidr,2a0d:3dc1:7208::/48,proxy
 ip6-cidr,2a0d:3dc1:7d0f::/48,proxy
 ip6-cidr,2a0d:3dc1:7d11::/48,proxy
 ip6-cidr,2a0d:3dc1:7d12::/48,proxy
-ip6-cidr,2a0d:3dc1:b562::/48,proxy
 ip6-cidr,2a0d:3dc1:b5b8::/47,proxy
 ip6-cidr,2a0d:3dc1:bd10::/47,proxy
-ip6-cidr,2a0d:3dc1:bf7b::/48,proxy
+ip6-cidr,2a0d:3dc1:bfd8::/47,proxy
+ip6-cidr,2a0d:3dc1:bfda::/48,proxy
+ip6-cidr,2a0d:3dc1:c069::/48,proxy
+ip6-cidr,2a0d:3dc1:c3cd::/48,proxy
+ip6-cidr,2a0d:3dc1:c3ce::/47,proxy
+ip6-cidr,2a0d:3dc1:c3ef::/48,proxy

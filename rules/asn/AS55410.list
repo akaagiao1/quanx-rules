@@ -1,5 +1,9 @@
 # Source: MetaCubeX/meta-rules-dat/sing/asn/AS55410.json
 # Unsupported entries: 0; see reports/
+ip-cidr,1.187.36.0/22,proxy
+ip-cidr,1.187.40.0/21,proxy
+ip-cidr,1.187.48.0/21,proxy
+ip-cidr,1.187.56.0/23,proxy
 ip-cidr,103.29.44.0/22,proxy
 ip-cidr,103.75.251.0/24,proxy
 ip-cidr,104.113.240.0/22,proxy
@@ -30,6 +34,8 @@ ip-cidr,124.247.240.0/22,proxy
 ip-cidr,124.247.244.0/23,proxy
 ip-cidr,124.247.247.0/24,proxy
 ip-cidr,124.247.248.0/24,proxy
+ip-cidr,124.247.251.0/24,proxy
+ip-cidr,144.48.54.0/23,proxy
 ip-cidr,167.160.100.0/22,proxy
 ip-cidr,167.160.104.0/21,proxy
 ip-cidr,167.160.112.0/22,proxy
@@ -117,6 +123,7 @@ ip-cidr,45.116.105.0/24,proxy
 ip-cidr,45.116.106.0/23,proxy
 ip-cidr,45.156.159.0/24,proxy
 ip-cidr,45.85.190.0/24,proxy
+ip-cidr,62.101.162.0/23,proxy
 ip-cidr,62.169.140.0/22,proxy
 ip-cidr,65.38.101.0/24,proxy
 ip-cidr,65.38.113.0/24,proxy
@@ -348,6 +355,8 @@ ip6-cidr,2402:8100:3212::/47,proxy
 ip6-cidr,2402:8100:3214::/46,proxy
 ip6-cidr,2402:8100:3218::/45,proxy
 ip6-cidr,2402:8100:3220::/43,proxy
+ip6-cidr,2402:8100:33a0::/43,proxy
+ip6-cidr,2402:8100:33c0::/43,proxy
 ip6-cidr,2402:8100:34b0::/44,proxy
 ip6-cidr,2402:8100:34c0::/42,proxy
 ip6-cidr,2402:8100:3500::/40,proxy
