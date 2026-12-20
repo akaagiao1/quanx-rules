@@ -1,6 +1,6 @@
 # QuanX 全量分类目录
 
-上游快照：`e8d060f450946d36059a865cb75cbf7e20f19c10`
+上游快照：`0dfdb563a0a358a2aae7d899de99fd7a560c23ae`
 
 所有文件默认策略为 `proxy`；订阅时用 `force-policy` 指定自己的策略组。
 partial 表示含无法转换的域名正则；unsupported-only 和 empty 不提供空订阅。
@@ -11,4 +11,4 @@ partial 表示含无法转换的域名正则；unsupported-only 和 empty 不提
 | geo-lite/geoip | 12 | [1](indexes/geo-lite/geoip/0001.md) |
 | geo-lite/geosite | 24 | [1](indexes/geo-lite/geosite/0001.md) |
 | geo/geoip | 261 | [1](indexes/geo/geoip/0001.md) |
-| geo/geosite | 2,039 | [1](indexes/geo/geosite/0001.md) · [2](indexes/geo/geosite/0002.md) · [3](indexes/geo/geosite/0003.md) |
+| geo/geosite | 2,040 | [1](indexes/geo/geosite/0001.md) · [2](indexes/geo/geosite/0002.md) · [3](indexes/geo/geosite/0003.md) |
