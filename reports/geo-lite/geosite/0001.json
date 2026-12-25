@@ -1,51 +1,91 @@
 [
   {
     "path": "rules/geo-lite/geosite/abema.list",
-    "rules": 23,
-    "sha256": "00d800ebd49627b78fae709cc09c5b970770a786111702f0e4cf72979b03f499",
+    "rules": 21,
+    "sha256": "13447d7f88595b270b04c8f7321b00153eddd417682f5bfc5dd5206ca4795687",
     "source": "geo-lite/geosite/abema.json",
-    "source_entries": 23,
-    "source_sha256": "d7bff4eddd3e3029be51aaaca23914b0769d3b73b82ad2f673f031643c47a648",
+    "source_entries": 21,
+    "source_sha256": "a7a88f866fcd4a9d6e45f1945d7552ebb4b25f170290c844664011366bd8dbd8",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/apple.list",
-    "rules": 1566,
-    "sha256": "b8978a9c8f9767c3570d5338866706177e075d9f2d3b88fa293ae18bd71d35d4",
+    "rules": 1668,
+    "sha256": "5a251488a78278edcce0e08d280a7c826a79d22496764cc6151b8853cb7eed12",
     "source": "geo-lite/geosite/apple.json",
-    "source_entries": 1566,
-    "source_sha256": "ce49250501d55ec2814e3bc8d87dd4be4ba74852a80b37a4b1b1f983de4114b8",
+    "source_entries": 1668,
+    "source_sha256": "3f83adfe880dbaa929b2b8e4fc7b863961edf12782d72bdd4b10cd3f0ec61679",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/apple@ads.list",
+    "rules": 5,
+    "sha256": "b5dd45427a4e04b5be989ad42128ad8702e790abe827d9d182f5451d9a9b7599",
+    "source": "geo-lite/geosite/apple@ads.json",
+    "source_entries": 5,
+    "source_sha256": "d6bb0593b3a8df0ec6fd85cf23faed613374d28011205c905b4363cfe3264c5c",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/apple@cn.list",
+    "rules": 304,
+    "sha256": "5e0568c493a1fabb5bc0d513e3f78ed20ee4e06d4032522a121960af4dd319e7",
+    "source": "geo-lite/geosite/apple@cn.json",
+    "source_entries": 304,
+    "source_sha256": "5c5ba9ad21358ca8be3e09b2db94a1b1e4e6632af35d44e7fd7017d72ddc3b1a",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/applemusic.list",
-    "rules": 9,
-    "sha256": "14e3e7f13f6adb76d1bb65ba15ba2a8c90cb0745188eff9024fb5befbd4c33bf",
+    "rules": 19,
+    "sha256": "92a6143fb26b517630ee29f3b85e419b18db0e2bad8dcaef2b8c9f07b6d5f400",
     "source": "geo-lite/geosite/applemusic.json",
-    "source_entries": 9,
-    "source_sha256": "8350b700326153a636950ca2336bfb621ab56f208a0398ddb4b112a4b87794f4",
+    "source_entries": 19,
+    "source_sha256": "2f2f42a55a2e8d333965d87d2d5f55b92d91c668f1d23ffccf438fe00b14c30f",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/applemusic@cn.list",
+    "rules": 8,
+    "sha256": "5360b4fce5faa3475ca3324916612ccd15e0f41582c0f62cac3c74e26fbc07e1",
+    "source": "geo-lite/geosite/applemusic@cn.json",
+    "source_entries": 8,
+    "source_sha256": "11fd8e1fe4db2dbd0bb7d3d94b02b0ce3dfe998f9cfbad78cd40be3ee625cf89",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/bahamut.list",
-    "rules": 7,
-    "sha256": "8e9df97942f8eb336cd3024887924a3a4568d9eaa6a64c1c3f17771ec00ff4d9",
+    "rules": 5,
+    "sha256": "a66801abf0f6c93c3e42a8b6bc11eb4ce4568691f4bcefe98fb3bf36c8ac7c3c",
     "source": "geo-lite/geosite/bahamut.json",
-    "source_entries": 7,
-    "source_sha256": "6286ce65683e3cde87aebd4755c14ce5f94bd990ebfe5629559743c79f726f86",
+    "source_entries": 5,
+    "source_sha256": "fdf73a401595ecaeedc58bdafbaf828551499d2e158a8827bb9bc81300981def",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/bilibili.list",
-    "rules": 115,
-    "sha256": "a0cf2ef8d2cb387ba418692a0d2f7f7451ebd97e62a391d0d1ec5c964034a934",
+    "rules": 53,
+    "sha256": "b7fc132405790f4e8526da528cd0de4bbf701136bd32ffb1553dd3a768bc5c59",
     "source": "geo-lite/geosite/bilibili.json",
-    "source_entries": 115,
-    "source_sha256": "43084622f932919564b6da22de4e0aebc7747617cbd74a74f7e513f3523c8dd2",
+    "source_entries": 53,
+    "source_sha256": "a1735628901d8185c4e380ab001f9be0c700f21db805ee4fc12607671c56b9cc",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/bilibili@!cn.list",
+    "rules": 4,
+    "sha256": "7008b768506c7a176135465014c3e022624e613347a2c80af12beebba43ea800",
+    "source": "geo-lite/geosite/bilibili@!cn.json",
+    "source_entries": 4,
+    "source_sha256": "124adfec162d17b48f0aee45a5ba87ac7ce34244a7fd06d4f6b6154c8a61e72c",
     "status": "supported",
     "unsupported": []
   },
@@ -61,21 +101,103 @@
   },
   {
     "path": "rules/geo-lite/geosite/cloudflare.list",
-    "rules": 43,
-    "sha256": "8a6c7207c544292c33e81f5462b8a2c6b066acd5cad7fc2682a71c820f4b55df",
+    "rules": 76,
+    "sha256": "b9359e4e2a62a47c93cc67148814b1a62caac373c669ca38b4481f6cfe14fc51",
     "source": "geo-lite/geosite/cloudflare.json",
-    "source_entries": 43,
-    "source_sha256": "9b8d627a8278c62ce3a618d8c908c2961930b9dcacb5058040aa16e32b962d5c",
+    "source_entries": 76,
+    "source_sha256": "63ae0c2f7d1c27c054a63fe687854700ccb181ed557708d986706076c5648f1d",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/cloudflare@cn.list",
+    "rules": 19,
+    "sha256": "b89d304741d283a4088f07bd39179d4c1335e0c0184e5842038a6a5931201e2b",
+    "source": "geo-lite/geosite/cloudflare@cn.json",
+    "source_entries": 19,
+    "source_sha256": "e3d091b20b07d17e9aa854c1a54690de55c01a97a1240c10738a849cb586e16c",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/cloudflare@telemetry.list",
+    "rules": 2,
+    "sha256": "8ff7654d59c2cb36b01a12fde17702f897bbd28fc1e08435a71eb869e004343f",
+    "source": "geo-lite/geosite/cloudflare@telemetry.json",
+    "source_entries": 2,
+    "source_sha256": "fb5d23b11e3abb40a0575630c047b37296d86b23d487a4387a50aa82f60e068a",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/cn.list",
-    "rules": 3691,
-    "sha256": "951ea9dd7837f72061c132f43486d0af1ad86ee0272d31f6dacfe9797bb16923",
+    "rules": 6855,
+    "sha256": "43f1b3a67c18e4b7f0d62b038bd8146919bc611306f807eacbd3a94d95cfc645",
     "source": "geo-lite/geosite/cn.json",
-    "source_entries": 3691,
-    "source_sha256": "73c766764d769a455b69cffbbca032b78002644f2db2c6511bace53e4323e926",
+    "source_entries": 6858,
+    "source_sha256": "8bc507caa8741ef60a7b40b107113341a620a0dd8edc38ebfa3ca66f76139b79",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^.+-mihayo\\.akamaized\\.net$"
+      }
+    ]
+  },
+  {
+    "path": "rules/geo-lite/geosite/cn@ads.list",
+    "rules": 460,
+    "sha256": "2729ce2f65e793477a75917d7b354724fd2171bc66a966cc7a507e84d4dfa564",
+    "source": "geo-lite/geosite/cn@ads.json",
+    "source_entries": 460,
+    "source_sha256": "78b418b3ff71506c9684e93cc633f1207c5f62d91d7e2682139e4493600d52b3",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/cn@cn.list",
+    "rules": 76,
+    "sha256": "b501533fb7b6a4b403f550ec4cf9fd99f61c9e7ae0a2d48be41163f519a037ea",
+    "source": "geo-lite/geosite/cn@cn.json",
+    "source_entries": 79,
+    "source_sha256": "47392039eba62b2ecca0b29a3b10cd39449b1b46bc39017e01aee044d1b0da89",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^.+-mihayo\\.akamaized\\.net$"
+      }
+    ]
+  },
+  {
+    "path": "rules/geo-lite/geosite/cn@telemetry.list",
+    "rules": 122,
+    "sha256": "43553e1a2c2a369cc8c5720b019b6a8a86c935fa579e90b754b88a26876f2cf0",
+    "source": "geo-lite/geosite/cn@telemetry.json",
+    "source_entries": 122,
+    "source_sha256": "6a5ce6db9e12d8e5b211f120ebf31deb2d32e390b71ab965d1e051d03e495692",
     "status": "supported",
     "unsupported": []
   },
@@ -91,71 +213,230 @@
   },
   {
     "path": "rules/geo-lite/geosite/github.list",
-    "rules": 31,
-    "sha256": "4ed11de370198ab0dc9ac25ee3a2661901a30b735824b4c9427e69b97dcefc63",
+    "rules": 64,
+    "sha256": "9ac40d555ad2b2d712c9e62e0a796a8806aca1207d8a1ab4b4888ff72d516408",
     "source": "geo-lite/geosite/github.json",
-    "source_entries": 31,
-    "source_sha256": "5825b9b571a19bb9829e1371e5afb79481cb2f3c7e83c7eef0694b9f9be85d41",
+    "source_entries": 64,
+    "source_sha256": "cf0ee82fb2484c3db79170864aabc08bf7f30a38fd40c0839bc7406c27237555",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/github@telemetry.list",
+    "rules": 4,
+    "sha256": "8459ceb2366e6d8a69fbf4c47c07775f8f387f2c0affad744172ee8597cb1db3",
+    "source": "geo-lite/geosite/github@telemetry.json",
+    "source_entries": 4,
+    "source_sha256": "d40f6973a1b8e3941f7ec5334c1f3b3c0a1cb09cb3cec834987f1a2b7172521f",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/google.list",
-    "rules": 690,
-    "sha256": "beb4322d54a89d81d8ca4935710c54ac5d036cb6f6eb6837cc7a352ac00a7ede",
+    "rules": 969,
+    "sha256": "4ee178c8a09d19d9b76cdbde58d5d0afb1eb8d65c61c0f81ffbe4403c91f0a6e",
     "source": "geo-lite/geosite/google.json",
-    "source_entries": 690,
-    "source_sha256": "b1bbfdf5562e1f43f783760f4618247191dfd34e25f9c3ce06c09be4f210133d",
+    "source_entries": 971,
+    "source_sha256": "85b06ac6f906e2fcac35d9c80e52795f4f9d6ab3e2e22b15f82b6193f33a199f",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+      }
+    ]
+  },
+  {
+    "path": "rules/geo-lite/geosite/google@!cn.list",
+    "rules": 7,
+    "sha256": "fdb49eaed6071aa071d819dc41f04d2e65d794773e04b5a7375e72db9dd7bead",
+    "source": "geo-lite/geosite/google@!cn.json",
+    "source_entries": 7,
+    "source_sha256": "b71dc150579d9b58997a3a455703cae46c5bfa80cac24bf9dfd788d7d4289991",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/google@ads.list",
+    "rules": 55,
+    "sha256": "bbd98abeb871763cdd670f3f8135889f2fb3377bf1beb28b5bb7fa1774e59b9e",
+    "source": "geo-lite/geosite/google@ads.json",
+    "source_entries": 55,
+    "source_sha256": "7c4c11e770524c501c7bff77cae9c60fca9c1debd8c476d9d101efc889b24219",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/google@cn.list",
+    "rules": 124,
+    "sha256": "9a06501c94ff655449763e9021c7a71ba7664b60a1cc49fd42b9c7aece2b7b21",
+    "source": "geo-lite/geosite/google@cn.json",
+    "source_entries": 126,
+    "source_sha256": "3e25db34a040bbd29efef4095208d765e1cc0bcf46fb0dbbf62122999f756c12",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+      }
+    ]
+  },
+  {
+    "path": "rules/geo-lite/geosite/google@telemetry.list",
+    "rules": 5,
+    "sha256": "b4faad9874634aafe856e76af72f96375d3143759682e2f31c75b1e32c0ab1d2",
+    "source": "geo-lite/geosite/google@telemetry.json",
+    "source_entries": 5,
+    "source_sha256": "3482ae38cc097ff486865c19ec85f03ab1e33cc60ad3e3db76e61611be3e2ef6",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/microsoft.list",
-    "rules": 668,
-    "sha256": "8023062941e6cb6732e3d1aeb1e52cc49071a6a640d928f26dbae7eebe72408a",
+    "rules": 713,
+    "sha256": "4855aa2d3c3dda53fd85fb70ffdae4a9175636aeef7787574e9291c9b940d70b",
     "source": "geo-lite/geosite/microsoft.json",
-    "source_entries": 668,
-    "source_sha256": "63cc2342072a486d7cd04476c9cda4819b3700122e410c0acf777add7d70ea1c",
+    "source_entries": 713,
+    "source_sha256": "3c55e74527778fd57c205ba89afb233086d6e8f8575b40927e16a9a44d02ff52",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/microsoft@ads.list",
+    "rules": 7,
+    "sha256": "50c9e9b8b0c139ddbcd5309f56af89efb330c9227d473dbafbed8970c5779dee",
+    "source": "geo-lite/geosite/microsoft@ads.json",
+    "source_entries": 7,
+    "source_sha256": "5198cad9a443dac62df2b3d94eac7d8f2e6ee279b74c3b450d6ce9d7473a3db5",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/microsoft@cn.list",
+    "rules": 189,
+    "sha256": "10c48cd1bfacbf42c9dc034116bf435d9bc2957905d33438000b1f371b6dacb3",
+    "source": "geo-lite/geosite/microsoft@cn.json",
+    "source_entries": 189,
+    "source_sha256": "bcf19254fd9c932d0d8dd817e8632ddf5b3e5bd76cef3ab2f8706408fb13221d",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/microsoft@telemetry.list",
+    "rules": 17,
+    "sha256": "ed71194a3f21a56293a4751b74945c9eb2fafd3a579c641b0bd4c46876f98bae",
+    "source": "geo-lite/geosite/microsoft@telemetry.json",
+    "source_entries": 17,
+    "source_sha256": "1930cec136cf49d57e31e270aac46d1e2d3cceb614372c1da0c1905bfb938c5a",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/netflix.list",
-    "rules": 36,
-    "sha256": "ef5acad88b1ccfa04423fbb5da896fa43cf0ad82772e5853ed6d2169c8e07ba7",
+    "rules": 24,
+    "sha256": "822c629d110c2f6363d7599567a6e313cd2958c076f9fdac5cc1c7e361487500",
     "source": "geo-lite/geosite/netflix.json",
-    "source_entries": 36,
-    "source_sha256": "670013dd2e9d61be3572efbf55cd033a017fb8ce3a6a3dfc7ede0534f3d25582",
-    "status": "supported",
-    "unsupported": []
+    "source_entries": 28,
+    "source_sha256": "ef9f33be2216d311421f7971b2e89085e03c50ae9fa17e49ce3594957c339a28",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+      }
+    ]
   },
   {
     "path": "rules/geo-lite/geosite/onedrive.list",
-    "rules": 16,
-    "sha256": "69b7b0352a0177e9f0c73c9011abdb9aaeb7df8e7860f8c95ebef66b1bad480b",
+    "rules": 11,
+    "sha256": "0c5380b08397e609737258fd93e60107a793db77d963fc88ac3d4a521a90344d",
     "source": "geo-lite/geosite/onedrive.json",
-    "source_entries": 16,
-    "source_sha256": "b2f1fcdd5b9a93c52175a0709be22fc297b594bbb2c5dd8186dc578abccd2c9e",
+    "source_entries": 11,
+    "source_sha256": "6936c07261625686cbefdc9e007b9512c6cf4e32da020f3bce72822728981e96",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/openai.list",
-    "rules": 32,
-    "sha256": "0a2f39c5290f473333fadfe0fc475255ab57bdb8592144bbe6a7f6baafdac89b",
+    "rules": 29,
+    "sha256": "6c9cbed98598084f76f67d0c72255cd793474ac765d8aa2bb5c276b91ea1cf7e",
     "source": "geo-lite/geosite/openai.json",
-    "source_entries": 32,
-    "source_sha256": "35da28cfa0632148142a005103a360391d59fd5f886e0657886ddda62b3fdc16",
+    "source_entries": 30,
+    "source_sha256": "7c65a395addd1e795bbf46fec7e64664c0c3fbec856e68f5654d6cdf464327d4",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+      }
+    ]
+  },
+  {
+    "path": "rules/geo-lite/geosite/openai@ads.list",
+    "rules": 6,
+    "sha256": "073ebdb55ea911ba363d784520da809cc9aa5688b675705c15764b670c148f1c",
+    "source": "geo-lite/geosite/openai@ads.json",
+    "source_entries": 6,
+    "source_sha256": "0c250953b69d1ccdba53d5a4899f9a348790307d66a19e363a4f0c8f709008f1",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/openai@telemetry.list",
+    "rules": 5,
+    "sha256": "3f2377d099d5a6bca1ea62e6646ebaaf64b9cd48d0e5d53ee14dfaba748a53ee",
+    "source": "geo-lite/geosite/openai@telemetry.json",
+    "source_entries": 5,
+    "source_sha256": "05198fa78637e50f3132fff82c6ae57105c9ed3742db643ffe05ca4dc5771d2f",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/pixiv.list",
-    "rules": 8,
-    "sha256": "cf0d1768556c155160c17fe0ee4a44eafac079d6bb09925b69a2bd5863aa6e84",
+    "rules": 11,
+    "sha256": "d5eb332793a4b4749920997c8a620defdb1e61d4a7081a000d8cd2854e5be8cf",
     "source": "geo-lite/geosite/pixiv.json",
-    "source_entries": 8,
-    "source_sha256": "7ec135e7b4635bda76d6a80dd78a3e9d3655282f2b0bf963df4e22a788675a8d",
+    "source_entries": 11,
+    "source_sha256": "63dfaacc4ea86c3cbfd23e3e2bb39537ce3c4546367f0a2de486313bc2955fe7",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/pixiv@ads.list",
+    "rules": 1,
+    "sha256": "d56d887626b8686593a8e40956195f6e7a3a472fce608a1dc1f9dbab9ace39aa",
+    "source": "geo-lite/geosite/pixiv@ads.json",
+    "source_entries": 1,
+    "source_sha256": "bd3395d2183cc5594e34693d67edf59ed39eb5e42efd5267b8e3680a0a47c6eb",
     "status": "supported",
     "unsupported": []
   },
@@ -177,71 +458,284 @@
   },
   {
     "path": "rules/geo-lite/geosite/proxy.list",
-    "rules": 1659,
-    "sha256": "e7b42d0a97b0c0b51e0e2eb10bd4ebb3f30db7d7ea4b8df355886c9fb7a85d8a",
+    "rules": 5013,
+    "sha256": "6d9b477ffe36fc2cb2a5131fea109ff80cad3c46e240a5d5437171b3fece4479",
     "source": "geo-lite/geosite/proxy.json",
-    "source_entries": 1659,
-    "source_sha256": "a2d95656c049328727f2dc7f635d1b6069fba5d5b202955b0d5b199ccb21d46c",
+    "source_entries": 5021,
+    "source_sha256": "a26c40cc0af0f74823098e6f6fc4881bfc88348f64059d8058547fbcaf7c5090",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+      }
+    ]
+  },
+  {
+    "path": "rules/geo-lite/geosite/proxy@!cn.list",
+    "rules": 7,
+    "sha256": "a485450b73184bb8207dd83d1eb03c2dfc607a1bc31338fab644169e95d33908",
+    "source": "geo-lite/geosite/proxy@!cn.json",
+    "source_entries": 7,
+    "source_sha256": "b71dc150579d9b58997a3a455703cae46c5bfa80cac24bf9dfd788d7d4289991",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/proxy@ads.list",
+    "rules": 53,
+    "sha256": "c5af746bd95dc1f4d8b025b9cc2e5643da9316e17b95dcf06565a0cdb6a42c1e",
+    "source": "geo-lite/geosite/proxy@ads.json",
+    "source_entries": 53,
+    "source_sha256": "4a396857dd159df5b66b22a249eaeb97a232a086ffe93d9a47c0df93ed23518f",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/proxy@telemetry.list",
+    "rules": 6,
+    "sha256": "74b3b78d22eb830d38b1b0e22c07e284b99603f6f33cd92a73c2863a4aa9ea5d",
+    "source": "geo-lite/geosite/proxy@telemetry.json",
+    "source_entries": 6,
+    "source_sha256": "63f14fd9b52db3d4a2ce90632ed173144a73e33ee96aa5660cdfc9f01952ef80",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/proxymedia.list",
-    "rules": 26,
-    "sha256": "85b7356ea7184061ace3a02a4e4b9c74d65211e17f0915f1f27daccdcaa2631b",
+    "rules": 2183,
+    "sha256": "4237af7971e4121e637b0ba324e2e6acad9de4e9d12d826274c6f84ffd502424",
     "source": "geo-lite/geosite/proxymedia.json",
-    "source_entries": 26,
-    "source_sha256": "fb570ab2c0163b10c1ba7d6d447a1d66e30e86b5b9b583fbc9f9187ea813fc47",
+    "source_entries": 2193,
+    "source_sha256": "ca2a51d14e82bef7f768684da443431a2330392c1df5e70fab30c827fbfc3c5d",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^[0-9]+vod-adaptive\\.akamaized\\.net$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^epicgames-download\\d\\.akamaized\\.net$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^ewcdn[0-9]+\\.nowe\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^hses[1-7]?\\.akamaized\\.net$"
+      }
+    ]
+  },
+  {
+    "path": "rules/geo-lite/geosite/proxymedia@!cn.list",
+    "rules": 41,
+    "sha256": "700604f598c65b4773fac985650c6969dc7ac0e4af57155efd75f6cda54b31ce",
+    "source": "geo-lite/geosite/proxymedia@!cn.json",
+    "source_entries": 41,
+    "source_sha256": "e34f92467f7198fe28534361b0a13fc6ed55ebfb7f3d056030f315dd140c0d26",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/proxymedia@ads.list",
+    "rules": 9,
+    "sha256": "62420f73d93913b789c425e7f453ecf5a0b9d83339f53a10d979067cde68f6e6",
+    "source": "geo-lite/geosite/proxymedia@ads.json",
+    "source_entries": 9,
+    "source_sha256": "f5902e6734932a5d1dea55324d6abe3b91441ad68d4a081c3d05bede809ea941",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/proxymedia@cn.list",
+    "rules": 103,
+    "sha256": "cf1f7dfe41428fdd0ee7c59b990a71e4bccf3cdbbd0b7a1be8755bd4be307445",
+    "source": "geo-lite/geosite/proxymedia@cn.json",
+    "source_entries": 105,
+    "source_sha256": "0dc25e8d249a4b02e9e2ab6f556b2b7470da4aac7bf6363e0ee985272d159083",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
+      }
+    ]
+  },
+  {
+    "path": "rules/geo-lite/geosite/proxymedia@telemetry.list",
+    "rules": 4,
+    "sha256": "b1323c6324290431f42e5719b857b565c7a5350f4b871648f95e6956d56012e7",
+    "source": "geo-lite/geosite/proxymedia@telemetry.json",
+    "source_entries": 4,
+    "source_sha256": "bdc6158c3ccc17049934387936c008980d091b6a46d9c4300f227563e2234192",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/spotify.list",
-    "rules": 27,
-    "sha256": "0d2b1188c1478567580191f727bce0bbdf8f6b6a4b1335d475b3850c2b29ddfb",
+    "rules": 28,
+    "sha256": "38df30284c7669d4d59c4bcaa4e3a4837700ca00f0000dde75fac04f5ef4be2e",
     "source": "geo-lite/geosite/spotify.json",
-    "source_entries": 27,
-    "source_sha256": "a690ea02a4722feb9220706ea372c5fdd7a412493ba9c5ead080d8da9d0af918",
+    "source_entries": 28,
+    "source_sha256": "9503096618b1517ced19e6d58772a6822c086765463ee3eb2844eacb27f26718",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/spotify@ads.list",
+    "rules": 3,
+    "sha256": "ded495a58cb4f1af35b9adf93be77081151cf4e415350514485bf604dccadab8",
+    "source": "geo-lite/geosite/spotify@ads.json",
+    "source_entries": 3,
+    "source_sha256": "4f9af4d78280f3bebcd7a98917d36484e69c6ae64ac9cc0cbd8b7a298a773571",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/telegram.list",
-    "rules": 25,
-    "sha256": "179a42548ee6f9697aff2302eccbc2fbafde134274407400334a6afa83b358e6",
+    "rules": 21,
+    "sha256": "14e843fb75bce0def9ce367145752b81746d6d240725eacffb6a4233b56b2348",
     "source": "geo-lite/geosite/telegram.json",
-    "source_entries": 25,
-    "source_sha256": "38d13641f2cd8d1c61e05b4a3953a93f9b9a4d11bbef160c56fbb1532f1a619d",
+    "source_entries": 21,
+    "source_sha256": "54a7fc8bdae3b55473763208cbe0e1bcbdc84336d0671d329e587fcf75489d5c",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/tiktok.list",
-    "rules": 34,
-    "sha256": "b50c411557b0b0e5c6a02e794ec051ff8ccd28cf34b913df107ea24b0b38eca6",
+    "rules": 40,
+    "sha256": "cabd9cf0c6b6b98b5e9d44d5145d8f4d5bc8588a9e1263639b49c50beba687a9",
     "source": "geo-lite/geosite/tiktok.json",
-    "source_entries": 34,
-    "source_sha256": "37f784fc7d64c7d977913c361c67b4f890793870e50729fac88f3b270d055137",
+    "source_entries": 40,
+    "source_sha256": "034401be3c1ace4d060ee9e585921c9d24461bd9941ba3c5b7fbfadec6fe1606",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/tiktok@!cn.list",
+    "rules": 40,
+    "sha256": "3615dca785e7cb43f7e786f7bda31863de40255374f11aaec9bf97858064d6a0",
+    "source": "geo-lite/geosite/tiktok@!cn.json",
+    "source_entries": 40,
+    "source_sha256": "034401be3c1ace4d060ee9e585921c9d24461bd9941ba3c5b7fbfadec6fe1606",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/tiktok@ads.list",
+    "rules": 1,
+    "sha256": "e22134619b3dc5b56f0628a5eca5a9e1a809d033bc2704c8c45ef315b911d0c8",
+    "source": "geo-lite/geosite/tiktok@ads.json",
+    "source_entries": 1,
+    "source_sha256": "06237359a8b27374b7e36f8c806c659c8a3710459a5971ff6527c919b64e9175",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/twitter.list",
-    "rules": 27,
-    "sha256": "d9775a8c56ecf481ad54c46afa81d9683bbc8aa77ce2a84db41cde9835bf36d8",
+    "rules": 24,
+    "sha256": "c97e426dc42e216862891e0aa4ebc8d269d1cfd12a6fe5d5fe7d9998cf90c746",
     "source": "geo-lite/geosite/twitter.json",
-    "source_entries": 27,
-    "source_sha256": "0f54bc1c6f229e9eb6967873fbc13013e1e138cf264e0419729b7c8d773fe467",
+    "source_entries": 24,
+    "source_sha256": "6ab196c7d01d623e3e6deca398adc1ccfc86b5b7f638add0a45853f1f20a5647",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/twitter@ads.list",
+    "rules": 1,
+    "sha256": "54bffeab2263eaaa46df98983545938e771ee68c231d59f27cdb40708bda2986",
+    "source": "geo-lite/geosite/twitter@ads.json",
+    "source_entries": 1,
+    "source_sha256": "1bba8263d36a48106bf79439be28f2cf2b1afea0b363dbe314125974c9b5aeeb",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/youtube.list",
-    "rules": 180,
-    "sha256": "b4868ea5799ce35df2391b4a0c3020228418777d6ea14d893518b93448693043",
+    "rules": 179,
+    "sha256": "198663780296da3b6bada5ba8ed5851f06421321eebf768f15f22544e47ed7f2",
     "source": "geo-lite/geosite/youtube.json",
-    "source_entries": 180,
-    "source_sha256": "9a3584dd8cc9e93d54f6a46afe232a882afda2587dd4666638ef3728ae48b481",
+    "source_entries": 179,
+    "source_sha256": "162180735f24d33dd86aaaec6fc067c0db1ace24263934c212176ba7efbd8fa7",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/youtube@ads.list",
+    "rules": 1,
+    "sha256": "968fadd29bcc02f6c6c8759e7e2724ca1993b79e435549498e67aa4b1bd948a9",
+    "source": "geo-lite/geosite/youtube@ads.json",
+    "source_entries": 1,
+    "source_sha256": "836e1dbcbc21040e2c3567b1907b292fce1ef7195c68293c919876193289905e",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/youtube@cn.list",
+    "rules": 1,
+    "sha256": "648e77e2930807ba52671bfb94d665e3a2266033db5a3250ae1da33e7b893ddf",
+    "source": "geo-lite/geosite/youtube@cn.json",
+    "source_entries": 1,
+    "source_sha256": "4156514d019e994a56b7de7397f6d0e9e604f37913e1066bc4ff04fe43fe5109",
     "status": "supported",
     "unsupported": []
   }
