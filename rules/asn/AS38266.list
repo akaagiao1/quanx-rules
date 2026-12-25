@@ -63,7 +63,12 @@ ip-cidr,42.105.240.0/21,proxy
 ip-cidr,42.105.248.0/22,proxy
 ip-cidr,42.105.252.0/24,proxy
 ip-cidr,42.105.254.0/23,proxy
-ip-cidr,42.106.0.0/15,proxy
+ip-cidr,42.106.0.0/19,proxy
+ip-cidr,42.106.112.0/20,proxy
+ip-cidr,42.106.128.0/17,proxy
+ip-cidr,42.106.32.0/20,proxy
+ip-cidr,42.106.64.0/19,proxy
+ip-cidr,42.107.0.0/16,proxy
 ip-cidr,42.108.0.0/16,proxy
 ip-cidr,42.109.0.0/18,proxy
 ip-cidr,42.109.112.0/21,proxy
@@ -77,11 +82,10 @@ ip-cidr,42.110.0.0/16,proxy
 ip-cidr,42.111.0.0/17,proxy
 ip-cidr,42.111.128.0/19,proxy
 ip-cidr,42.111.160.0/21,proxy
-ip-cidr,42.111.180.0/22,proxy
 ip-cidr,42.111.188.0/22,proxy
 ip-cidr,42.111.192.0/18,proxy
 ip6-cidr,2402:3a80:1000::/42,proxy
-ip6-cidr,2402:3a80:100::/43,proxy
+ip6-cidr,2402:3a80:100::/40,proxy
 ip6-cidr,2402:3a80:1060::/48,proxy
 ip6-cidr,2402:3a80:1068::/47,proxy
 ip6-cidr,2402:3a80:1078::/45,proxy
@@ -104,7 +108,6 @@ ip6-cidr,2402:3a80:1438::/45,proxy
 ip6-cidr,2402:3a80:1440::/46,proxy
 ip6-cidr,2402:3a80:1500::/43,proxy
 ip6-cidr,2402:3a80:15a0::/43,proxy
-ip6-cidr,2402:3a80:160::/43,proxy
 ip6-cidr,2402:3a80:1640::/42,proxy
 ip6-cidr,2402:3a80:16a0::/44,proxy
 ip6-cidr,2402:3a80:16e0::/43,proxy
@@ -118,7 +121,6 @@ ip6-cidr,2402:3a80:172c::/48,proxy
 ip6-cidr,2402:3a80:1730::/48,proxy
 ip6-cidr,2402:3a80:1732::/48,proxy
 ip6-cidr,2402:3a80:1760::/48,proxy
-ip6-cidr,2402:3a80:180::/41,proxy
 ip6-cidr,2402:3a80:1820::/43,proxy
 ip6-cidr,2402:3a80:1860::/43,proxy
 ip6-cidr,2402:3a80:18::/46,proxy
@@ -165,6 +167,7 @@ ip6-cidr,2402:3a80:1e60::/43,proxy
 ip6-cidr,2402:3a80:1ea0::/43,proxy
 ip6-cidr,2402:3a80:1ec0::/43,proxy
 ip6-cidr,2402:3a80:1f20::/43,proxy
+ip6-cidr,2402:3a80:1f80::/43,proxy
 ip6-cidr,2402:3a80:1fc0::/43,proxy
 ip6-cidr,2402:3a80:1ff0::/48,proxy
 ip6-cidr,2402:3a80:1ffe::/48,proxy
@@ -304,6 +307,8 @@ ip6-cidr,2402:3a80:44c1::/48,proxy
 ip6-cidr,2402:3a80:44c2::/48,proxy
 ip6-cidr,2402:3a80:44c8::/48,proxy
 ip6-cidr,2402:3a80:44d3::/48,proxy
+ip6-cidr,2402:3a80:44ec::/47,proxy
+ip6-cidr,2402:3a80:44ef::/48,proxy
 ip6-cidr,2402:3a80:4500::/46,proxy
 ip6-cidr,2402:3a80:4504::/48,proxy
 ip6-cidr,2402:3a80:4508::/46,proxy

@@ -18,10 +18,8 @@ host,cdn1.apple-mapkit.com,proxy
 host,cdn2.apple-mapkit.com,proxy
 host,cdn3.apple-mapkit.com,proxy
 host,cdn4.apple-mapkit.com,proxy
-host,copilot-proxy.githubusercontent.com,proxy
 host,copilot-telemetry-service.githubusercontent.com,proxy
 host,copilot-telemetry.githubusercontent.com,proxy
-host,copilot-workspace.githubnext.com,proxy
 host,copilotprodattachments.blob.core.windows.net,proxy
 host,crashlyticsreports-pa.googleapis.com,proxy
 host,d29vzk4ow07wi7.cloudfront.net,proxy
@@ -56,8 +54,6 @@ host,github-production-repository-image-32fea6.s3.amazonaws.com,proxy
 host,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,proxy
 host,github-production-user-asset-6210df.s3.amazonaws.com,proxy
 host,gitlab-assets.oss-cn-hongkong.aliyuncs.com,proxy
-host,homebrew.bintray.com,proxy
-host,nix-community.github.io,proxy
 host,notary-submissions-prod.s3-accelerate.amazonaws.com,proxy
 host,notary-submissions-prod.s3.us-west-2.amazonaws.com,proxy
 host,p-events-delivery.akamaized.net,proxy
@@ -659,6 +655,7 @@ host-suffix,v8project.org,proxy
 host-suffix,vagrantcloud.com,proxy
 host-suffix,vagrantup.com,proxy
 host-suffix,vaultproject.io,proxy
+host-suffix,vercel-analytics.com,proxy
 host-suffix,vercel-dns.com,proxy
 host-suffix,vercel-insights.com,proxy
 host-suffix,vercel-status.com,proxy
@@ -668,6 +665,7 @@ host-suffix,vercel.blog,proxy
 host-suffix,vercel.com,proxy
 host-suffix,vercel.dev,proxy
 host-suffix,vercel.events,proxy
+host-suffix,vercel.link,proxy
 host-suffix,vercel.live,proxy
 host-suffix,vercel.pub,proxy
 host-suffix,vercel.sh,proxy
@@ -728,7 +726,6 @@ host-suffix,xposed.info,proxy
 host-suffix,yarnpkg.com,proxy
 host-suffix,yogalayout.com,proxy
 host-suffix,youtrack.cloud,proxy
-host-suffix,zed.dev,proxy
 host-suffix,zeit-world.co.uk,proxy
 host-suffix,zeit-world.com,proxy
 host-suffix,zeit-world.net,proxy

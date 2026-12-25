@@ -16,4 +16,7 @@ ip-cidr,45.240.0.0/13,proxy
 ip-cidr,62.135.0.0/17,proxy
 ip-cidr,62.241.128.0/19,proxy
 ip-cidr,82.201.128.0/17,proxy
-ip6-cidr,2c0e::/20,proxy
+ip6-cidr,2c0e:100::/32,proxy
+ip6-cidr,2c0e:40::/32,proxy
+ip6-cidr,2c0e::/32,proxy
+ip6-cidr,2c0e:c0::/32,proxy

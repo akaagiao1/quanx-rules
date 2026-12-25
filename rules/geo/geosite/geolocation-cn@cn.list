@@ -1,5 +1,8 @@
 # Source: MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-cn@cn.json
 # Unsupported entries: 3; see reports/
+host,account-cn.alibabacloud.com,proxy
+host,api.alibabacloud.com,proxy
+host,cn.alibabacloud.com,proxy
 host,izattime.qcomgeo2.com,proxy
 host,ntp.aliyun.com,proxy
 host,ntp.tencent.com,proxy
@@ -15,7 +18,7 @@ host,ntp5.aliyun.com,proxy
 host,ntp5.tencent.com,proxy
 host,ntp6.aliyun.com,proxy
 host,ntp7.aliyun.com,proxy
-host,time.amazonaws.cn,proxy
+host,status.alibabacloud.com,proxy
 host,time.izatcloud.net,proxy
 host,time.xtracloud.net,proxy
 host,xtratime.qcomgeo2.com,proxy
