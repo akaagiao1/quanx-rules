@@ -1,5 +1,25 @@
 [
   {
+    "path": "rules/geo/geosite/ieee.list",
+    "rules": 54,
+    "sha256": "e9b30d0e5a1bb29d06ee5a05701aa2a164381196391604d29c166e943cf1f498",
+    "source": "geo/geosite/ieee.json",
+    "source_entries": 54,
+    "source_sha256": "09793ee96c9445617ec7a131c38ea0faad3a8d0634f4e391fdcfd2ab6f7ee1f9",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/ifanr.list",
+    "rules": 7,
+    "sha256": "3485ce5838267d7142a12baaf3c79a29fa84d0380d6f2fed5eae8a8ae154da4a",
+    "source": "geo/geosite/ifanr.json",
+    "source_entries": 7,
+    "source_sha256": "65b7cbdb974bb0dc8c36fc70672e30377aa07e4074f0c1494ac8d70667f784c8",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
     "path": "rules/geo/geosite/ifast.list",
     "rules": 14,
     "sha256": "435e39f83078e4de32f371c1555cccdaf33357b199a2df9e924202adde1a45a5",
@@ -8096,11 +8116,11 @@
   },
   {
     "path": "rules/geo/geosite/tracker.list",
-    "rules": 240,
-    "sha256": "9013b02f0245576a4c8ee35c677ed3102fd41932814669fd754c41e58783be4d",
+    "rules": 244,
+    "sha256": "90f80f47ee53391e42497b16de18e98160f1fa7bd678a88d4d99b585cb02a77c",
     "source": "geo/geosite/tracker.json",
-    "source_entries": 240,
-    "source_sha256": "3e34764c52ba8015aa239959e2bf55c61a52fde8adfa6e24d4d027cda94dea5a",
+    "source_entries": 244,
+    "source_sha256": "0fca0ee26721b84b39f311667e79c28f01f5174ee2d68090fed2abb15947f712",
     "status": "supported",
     "unsupported": []
   },
@@ -10083,26 +10103,6 @@
     "source": "geo/geosite/ynet.json",
     "source_entries": 3,
     "source_sha256": "08fab92ce7f5159f4d5671bad129070ba48bb58a7cce876281ac830d0c1f1f82",
-    "status": "supported",
-    "unsupported": []
-  },
-  {
-    "path": "rules/geo/geosite/ynoproject.list",
-    "rules": 1,
-    "sha256": "ae65e059e9ee627403de33d6d6ce70af7014c6b2f759a0e5056e80704dc4f4a8",
-    "source": "geo/geosite/ynoproject.json",
-    "source_entries": 1,
-    "source_sha256": "c075d977c0e5d2518ac52f683c78b4d3d0fea1386b479ae71450f3d27b6cf590",
-    "status": "supported",
-    "unsupported": []
-  },
-  {
-    "path": "rules/geo/geosite/yokaverse.list",
-    "rules": 9,
-    "sha256": "4f7367139e70ac03c3754ff1dd8d4aae40bfc48c3592bcc6002e2e8e0d59e304",
-    "source": "geo/geosite/yokaverse.json",
-    "source_entries": 9,
-    "source_sha256": "b15881d129fac5e4d76f1444fb093b4810d06566d9f5376c2b85812948ca9315",
     "status": "supported",
     "unsupported": []
   }

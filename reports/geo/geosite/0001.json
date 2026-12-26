@@ -3422,6 +3422,26 @@
     "unsupported": []
   },
   {
+    "path": "rules/geo/geosite/category-captcha.list",
+    "rules": 55,
+    "sha256": "5af497d2973c28493427397b7bb6dbb06c2b9386b70c1e3be2c8fa4a91f44388",
+    "source": "geo/geosite/category-captcha.json",
+    "source_entries": 55,
+    "source_sha256": "da670de74d9e06b8b830b1c79a5cf7304d007aa73f42231c99543b50423a6f91",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/category-captcha@cn.list",
+    "rules": 3,
+    "sha256": "066cfb17a60679b7a445d8e94fae3a4c07a0cd0780e5a57a3766d7ab3f4d2b4b",
+    "source": "geo/geosite/category-captcha@cn.json",
+    "source_entries": 3,
+    "source_sha256": "6898c94ea2668511b67b7e5c80687604b2986c673e025b086407b5ca02bc309e",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
     "path": "rules/geo/geosite/category-cas.list",
     "rules": 259,
     "sha256": "6af08f8ed14afb2564407e01eb947f6ea3b892bbee82e0d9186a51e4a79637ba",
@@ -9473,11 +9493,11 @@
   },
   {
     "path": "rules/geo/geosite/geetest.list",
-    "rules": 2,
-    "sha256": "c1da22ebf9cb4ff8b3ef03e9a33447ab6c794e71a52ab549cada57037f1bee1b",
+    "rules": 4,
+    "sha256": "2de662a9331c9bff656764a1c66aa578769bdcef8925bfbe04bdb2d3cce5c3d5",
     "source": "geo/geosite/geetest.json",
-    "source_entries": 2,
-    "source_sha256": "92ce24c12a9798e3cff94134466e6120159ffaebbc86ad3345eb62e582b9fa89",
+    "source_entries": 4,
+    "source_sha256": "1985d73f25526f1707060427e7b8eb57f3d4766437ccbfb547d82a7759f2a9e4",
     "status": "supported",
     "unsupported": []
   },
@@ -9503,11 +9523,11 @@
   },
   {
     "path": "rules/geo/geosite/geolocation-!cn.list",
-    "rules": 26933,
-    "sha256": "2c14ab7af2def194f45a28d37ff2f67bdebb7219007288abd55074e9fb800222",
+    "rules": 26934,
+    "sha256": "7cc7655f959627d15f0a46e7229107f8605363a7f51dab7689f30a709c8e2209",
     "source": "geo/geosite/geolocation-!cn.json",
-    "source_entries": 27098,
-    "source_sha256": "35c4010b76035520511490ee4ed8b6e02c5c37490aedde7dcaefffd4b0ee900c",
+    "source_entries": 27099,
+    "source_sha256": "cf4dbdd0bd0847dc3ae046dc5276bd04ab47d032906b030ef68fca1a4e54ab97",
     "status": "partial",
     "unsupported": [
       {
@@ -10299,11 +10319,11 @@
   },
   {
     "path": "rules/geo/geosite/geolocation-cn.list",
-    "rules": 8597,
-    "sha256": "154906e978c95262e888fb65d1ef9fbade7649db6dfa66f646d5918895834c58",
+    "rules": 8599,
+    "sha256": "5ed405c375c684e0507d2d6510726f3a9bb3b1506f531b90592a80b04cea7be4",
     "source": "geo/geosite/geolocation-cn.json",
-    "source_entries": 8600,
-    "source_sha256": "dc217f4cd3f0cb9c30b1ffefd282ecbd3f0cf991dbba8bb43312c46c22c0fb3d",
+    "source_entries": 8602,
+    "source_sha256": "4ad1c2e3bc5e680677b62987468f1718952cbde1ad2e4950c1e0199215d212cf",
     "status": "partial",
     "unsupported": [
       {
@@ -10391,11 +10411,11 @@
   },
   {
     "path": "rules/geo/geosite/gfw.list",
-    "rules": 4474,
-    "sha256": "533404b818faed6da0fcabf1cec63d6f0116f63383bfe192088e0c5115022143",
+    "rules": 4475,
+    "sha256": "72cc2377a71fb8602035b01c591fdb58512524aff5a47aedf7f04159fffe5668",
     "source": "geo/geosite/gfw.json",
-    "source_entries": 4474,
-    "source_sha256": "e6fa6bad2dab7769c14f17cd4e0e8c063d2f18f428f16bdac92b1780308ac07d",
+    "source_entries": 4475,
+    "source_sha256": "339948fa037ba2a053726bb1debd7b3178b3a7cad0683138d8b4fab9af7a50c8",
     "status": "supported",
     "unsupported": []
   },
@@ -11966,26 +11986,6 @@
     "source": "geo/geosite/idg.json",
     "source_entries": 8,
     "source_sha256": "285c3892393cf4018568ba1639d3f75a8346720823737c7e6c67dc61f8a8905f",
-    "status": "supported",
-    "unsupported": []
-  },
-  {
-    "path": "rules/geo/geosite/ieee.list",
-    "rules": 54,
-    "sha256": "e9b30d0e5a1bb29d06ee5a05701aa2a164381196391604d29c166e943cf1f498",
-    "source": "geo/geosite/ieee.json",
-    "source_entries": 54,
-    "source_sha256": "09793ee96c9445617ec7a131c38ea0faad3a8d0634f4e391fdcfd2ab6f7ee1f9",
-    "status": "supported",
-    "unsupported": []
-  },
-  {
-    "path": "rules/geo/geosite/ifanr.list",
-    "rules": 7,
-    "sha256": "3485ce5838267d7142a12baaf3c79a29fa84d0380d6f2fed5eae8a8ae154da4a",
-    "source": "geo/geosite/ifanr.json",
-    "source_entries": 7,
-    "source_sha256": "65b7cbdb974bb0dc8c36fc70672e30377aa07e4074f0c1494ac8d70667f784c8",
     "status": "supported",
     "unsupported": []
   }
