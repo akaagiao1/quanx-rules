@@ -11,11 +11,11 @@
   },
   {
     "path": "rules/geo-lite/geosite/apple.list",
-    "rules": 1668,
-    "sha256": "5a251488a78278edcce0e08d280a7c826a79d22496764cc6151b8853cb7eed12",
+    "rules": 1669,
+    "sha256": "bc6a3fc4791146bfcffb62afe6b3101f461b6a35687f1bf26c412a222bf7dad7",
     "source": "geo-lite/geosite/apple.json",
-    "source_entries": 1668,
-    "source_sha256": "3f83adfe880dbaa929b2b8e4fc7b863961edf12782d72bdd4b10cd3f0ec61679",
+    "source_entries": 1669,
+    "source_sha256": "ca02cc15d832a43a27607b2a2a91215853e751a62651ee7d74f8368786930340",
     "status": "supported",
     "unsupported": []
   },
@@ -31,11 +31,11 @@
   },
   {
     "path": "rules/geo-lite/geosite/apple@cn.list",
-    "rules": 304,
-    "sha256": "5e0568c493a1fabb5bc0d513e3f78ed20ee4e06d4032522a121960af4dd319e7",
+    "rules": 305,
+    "sha256": "3f763335feab08d56a5d0670b18e12a851070a9d8b614c5bd4d05c5ac3343ec7",
     "source": "geo-lite/geosite/apple@cn.json",
-    "source_entries": 304,
-    "source_sha256": "5c5ba9ad21358ca8be3e09b2db94a1b1e4e6632af35d44e7fd7017d72ddc3b1a",
+    "source_entries": 305,
+    "source_sha256": "976aa21d7942223cd247ea2900161a179fa2496af9b768c012a6ca5316259a2c",
     "status": "supported",
     "unsupported": []
   },
@@ -213,13 +213,19 @@
   },
   {
     "path": "rules/geo-lite/geosite/github.list",
-    "rules": 64,
-    "sha256": "9ac40d555ad2b2d712c9e62e0a796a8806aca1207d8a1ab4b4888ff72d516408",
+    "rules": 44,
+    "sha256": "4a4122f4e3bd7d464b0c10e65c23baa1c206115dd61a9646282a60d6bcd533e9",
     "source": "geo-lite/geosite/github.json",
-    "source_entries": 64,
-    "source_sha256": "cf0ee82fb2484c3db79170864aabc08bf7f30a38fd40c0839bc7406c27237555",
-    "status": "supported",
-    "unsupported": []
+    "source_entries": 45,
+    "source_sha256": "5bbf86c8c1b805be4f105f6708ef2ead7de94dd136633afd2d9d4baac1a00f11",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$"
+      }
+    ]
   },
   {
     "path": "rules/geo-lite/geosite/github@telemetry.list",
@@ -233,11 +239,11 @@
   },
   {
     "path": "rules/geo-lite/geosite/google.list",
-    "rules": 969,
-    "sha256": "4ee178c8a09d19d9b76cdbde58d5d0afb1eb8d65c61c0f81ffbe4403c91f0a6e",
+    "rules": 983,
+    "sha256": "caa48b3d70171a6b8884e247f8019b8e9728e35c97dce5db7955f11a692f9838",
     "source": "geo-lite/geosite/google.json",
-    "source_entries": 971,
-    "source_sha256": "85b06ac6f906e2fcac35d9c80e52795f4f9d6ab3e2e22b15f82b6193f33a199f",
+    "source_entries": 985,
+    "source_sha256": "f53e1398f207545f5d535261de7af4f1605fdea8462e1689dab72e674899afef",
     "status": "partial",
     "unsupported": [
       {
@@ -306,12 +312,18 @@
   {
     "path": "rules/geo-lite/geosite/microsoft.list",
     "rules": 713,
-    "sha256": "4855aa2d3c3dda53fd85fb70ffdae4a9175636aeef7787574e9291c9b940d70b",
+    "sha256": "d57045ef4db506a82bea890851807269022760d9f1a84c628fba0ad3d59429e5",
     "source": "geo-lite/geosite/microsoft.json",
-    "source_entries": 713,
-    "source_sha256": "3c55e74527778fd57c205ba89afb233086d6e8f8575b40927e16a9a44d02ff52",
-    "status": "supported",
-    "unsupported": []
+    "source_entries": 714,
+    "source_sha256": "fffff159ac3d516a6d1879eca688ee8219033fba73e3feda2829a1daa990f1ec",
+    "status": "partial",
+    "unsupported": [
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$"
+      }
+    ]
   },
   {
     "path": "rules/geo-lite/geosite/microsoft@ads.list",
@@ -458,11 +470,11 @@
   },
   {
     "path": "rules/geo-lite/geosite/proxy.list",
-    "rules": 5054,
-    "sha256": "7d652f0fedfd53177261182337e44bd396511167f67ec4e306e6d07342c9df73",
+    "rules": 5048,
+    "sha256": "444b032bb79d64e8e44456d1dc901586617129cef98333c96c17d6069b6ef7d1",
     "source": "geo-lite/geosite/proxy.json",
-    "source_entries": 5062,
-    "source_sha256": "09a9168008fed6a011b3762c7000f2207a070b858c6934cffd0051de1baee308",
+    "source_entries": 5057,
+    "source_sha256": "ce1ea0094896c7f7369e3a5ddbc807c284dc14ef971e031cff0857419df0193f",
     "status": "partial",
     "unsupported": [
       {
@@ -484,6 +496,11 @@
         "field": "domain_regex",
         "reason": "Surge has no equivalent domain-regex routing filter",
         "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+      },
+      {
+        "field": "domain_regex",
+        "reason": "Surge has no equivalent domain-regex routing filter",
+        "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$"
       }
     ]
   },
@@ -519,11 +536,11 @@
   },
   {
     "path": "rules/geo-lite/geosite/proxymedia.list",
-    "rules": 2183,
-    "sha256": "4237af7971e4121e637b0ba324e2e6acad9de4e9d12d826274c6f84ffd502424",
+    "rules": 2198,
+    "sha256": "2505c59f3789b315250c4dc761d838c1066e9819ba3947f7856464883cbc8466",
     "source": "geo-lite/geosite/proxymedia.json",
-    "source_entries": 2193,
-    "source_sha256": "ca2a51d14e82bef7f768684da443431a2330392c1df5e70fab30c827fbfc3c5d",
+    "source_entries": 2208,
+    "source_sha256": "88b9ce53db3e5eeb78ae4c5a9d2cde54800cd5d4e1abac5bfb892f04399113a4",
     "status": "partial",
     "unsupported": [
       {
@@ -651,11 +668,11 @@
   },
   {
     "path": "rules/geo-lite/geosite/telegram.list",
-    "rules": 21,
-    "sha256": "14e843fb75bce0def9ce367145752b81746d6d240725eacffb6a4233b56b2348",
+    "rules": 22,
+    "sha256": "65cd04feefc3547d6e69a2d3550e6b8b3ac5641a3bfcbb33fee162eb1ce45cbb",
     "source": "geo-lite/geosite/telegram.json",
-    "source_entries": 21,
-    "source_sha256": "54a7fc8bdae3b55473763208cbe0e1bcbdc84336d0671d329e587fcf75489d5c",
+    "source_entries": 22,
+    "source_sha256": "b6d77b1ef1e987cf0edef5c564a356c5e52b2907dd906917c476c9392120ba95",
     "status": "supported",
     "unsupported": []
   },
@@ -691,31 +708,41 @@
   },
   {
     "path": "rules/geo-lite/geosite/twitter.list",
-    "rules": 24,
-    "sha256": "c97e426dc42e216862891e0aa4ebc8d269d1cfd12a6fe5d5fe7d9998cf90c746",
+    "rules": 25,
+    "sha256": "f6dbab2799bb8df90ec8ed92efd995d85b05e57e3366244f1f690416cfccc1c8",
     "source": "geo-lite/geosite/twitter.json",
-    "source_entries": 24,
-    "source_sha256": "6ab196c7d01d623e3e6deca398adc1ccfc86b5b7f638add0a45853f1f20a5647",
+    "source_entries": 25,
+    "source_sha256": "67cc72f18a44bfb81b2bffd98850b1146fb452afcbe47cfd82c45da217a435e9",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/twitter@ads.list",
-    "rules": 1,
-    "sha256": "54bffeab2263eaaa46df98983545938e771ee68c231d59f27cdb40708bda2986",
+    "rules": 2,
+    "sha256": "c6e4d2152a76aca288b1b78e763a3c914f7d301b03112933ae0b573e8f86dd14",
     "source": "geo-lite/geosite/twitter@ads.json",
+    "source_entries": 2,
+    "source_sha256": "2ac294863b53a6eb96c1a97318f00cc6169f22c029a5e0d2ed8388fe39c50372",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo-lite/geosite/twitter@telemetry.list",
+    "rules": 1,
+    "sha256": "b03bdcc218d86522e52c9402eece24d5d8759331427f4fe07d0c36bde75db2ad",
+    "source": "geo-lite/geosite/twitter@telemetry.json",
     "source_entries": 1,
-    "source_sha256": "1bba8263d36a48106bf79439be28f2cf2b1afea0b363dbe314125974c9b5aeeb",
+    "source_sha256": "f6170fbcfee7248e4c56748cc685d0ba7fe220dc9a04728b22c8aa3799398ca0",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo-lite/geosite/youtube.list",
-    "rules": 179,
-    "sha256": "198663780296da3b6bada5ba8ed5851f06421321eebf768f15f22544e47ed7f2",
+    "rules": 194,
+    "sha256": "b8e7a437ff3085604dac4303d948d400b4175487159ede28a009c8d3e6e2943a",
     "source": "geo-lite/geosite/youtube.json",
-    "source_entries": 179,
-    "source_sha256": "162180735f24d33dd86aaaec6fc067c0db1ace24263934c212176ba7efbd8fa7",
+    "source_entries": 194,
+    "source_sha256": "fbedebaece27847c53e2e6fc6485086c0c90e6780e12e9c80d2b21e29e6f5916",
     "status": "supported",
     "unsupported": []
   },

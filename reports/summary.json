@@ -1,13 +1,13 @@
 {
-  "categories": 86537,
+  "categories": 86545,
   "deduplicated_entries": 60,
   "format": "surge",
   "groups": {
     "asn": 84155,
     "geo-lite/geoip": 12,
-    "geo-lite/geosite": 57,
+    "geo-lite/geosite": 58,
     "geo/geoip": 261,
-    "geo/geosite": 2052
+    "geo/geosite": 2059
   },
   "manifests": [
     "reports/asn/0001.json",
@@ -102,18 +102,18 @@
     "reports/geo/geosite/0002.json",
     "reports/geo/geosite/0003.json"
   ],
-  "output_files": 86529,
-  "output_rules": 2418818,
+  "output_files": 86537,
+  "output_rules": 2418955,
   "repository": "akaagiao1/quanx-rules",
   "schema_version": 1,
-  "source_entries": 2419318,
-  "source_sha": "d2e804b9da5c4b468bac66973ce2a52682ca0e3b",
+  "source_entries": 2419463,
+  "source_sha": "dea562c6dce7f434e47d711b836a31a182daab65",
   "statuses": {
     "empty": 0,
-    "partial": 67,
-    "supported": 86462,
+    "partial": 71,
+    "supported": 86466,
     "unsupported-only": 8
   },
-  "unsupported_entries": 440,
+  "unsupported_entries": 448,
   "upstream_repository": "MetaCubeX/meta-rules-dat"
 }
