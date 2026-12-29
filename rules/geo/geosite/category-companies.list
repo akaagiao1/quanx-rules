@@ -1,5 +1,5 @@
 # Source: MetaCubeX/meta-rules-dat/sing/geo/geosite/category-companies.json
-# Unsupported entries: 6; see reports/
+# Unsupported entries: 7; see reports/
 host,1l-hit.mail.ru,proxy
 host,1l-hit.vkplay.ru,proxy
 host,2mdn-cn.net,proxy
@@ -198,6 +198,7 @@ host,dc1.ksn.kaspersky-labs.com,proxy
 host,dd-cdn.origin-apple.com.akadns.net,proxy
 host,dejavu.apple.com,proxy
 host,developer.microsoft.com,proxy
+host,device-config.pcms.apple.com,proxy
 host,devimages-cdn.apple.com,proxy
 host,devstreaming-cdn.apple.com,proxy
 host,dg-meta.video.google.com,proxy
@@ -6605,6 +6606,7 @@ host-suffix,reg.cloud,proxy
 host-suffix,reg.com,proxy
 host-suffix,reg.ru,proxy
 host-suffix,registeridm.com,proxy
+host-suffix,regprivate.ru,proxy
 host-suffix,relap.mail.ru,proxy
 host-suffix,relateiq.com,proxy
 host-suffix,renderingtoolkit.org,proxy
@@ -8076,11 +8078,16 @@ host-suffix,youtube.co.hu,proxy
 host-suffix,youtube.co.id,proxy
 host-suffix,youtube.co.il,proxy
 host-suffix,youtube.co.in,proxy
+host-suffix,youtube.co.it,proxy
 host-suffix,youtube.co.jp,proxy
 host-suffix,youtube.co.ke,proxy
 host-suffix,youtube.co.kr,proxy
 host-suffix,youtube.co.ma,proxy
+host-suffix,youtube.co.me,proxy
+host-suffix,youtube.co.ni,proxy
+host-suffix,youtube.co.nl,proxy
 host-suffix,youtube.co.nz,proxy
+host-suffix,youtube.co.rs,proxy
 host-suffix,youtube.co.th,proxy
 host-suffix,youtube.co.tz,proxy
 host-suffix,youtube.co.ug,proxy
@@ -8098,6 +8105,7 @@ host-suffix,youtube.com.bo,proxy
 host-suffix,youtube.com.br,proxy
 host-suffix,youtube.com.by,proxy
 host-suffix,youtube.com.co,proxy
+host-suffix,youtube.com.cy,proxy
 host-suffix,youtube.com.do,proxy
 host-suffix,youtube.com.ec,proxy
 host-suffix,youtube.com.ee,proxy
@@ -8111,6 +8119,7 @@ host-suffix,youtube.com.hn,proxy
 host-suffix,youtube.com.hr,proxy
 host-suffix,youtube.com.jm,proxy
 host-suffix,youtube.com.jo,proxy
+host-suffix,youtube.com.kh,proxy
 host-suffix,youtube.com.kw,proxy
 host-suffix,youtube.com.lb,proxy
 host-suffix,youtube.com.lv,proxy
@@ -8143,6 +8152,7 @@ host-suffix,youtube.cr,proxy
 host-suffix,youtube.cz,proxy
 host-suffix,youtube.de,proxy
 host-suffix,youtube.dk,proxy
+host-suffix,youtube.ec,proxy
 host-suffix,youtube.ee,proxy
 host-suffix,youtube.es,proxy
 host-suffix,youtube.fi,proxy
@@ -8151,8 +8161,10 @@ host-suffix,youtube.ge,proxy
 host-suffix,youtube.gr,proxy
 host-suffix,youtube.gt,proxy
 host-suffix,youtube.hk,proxy
+host-suffix,youtube.hn,proxy
 host-suffix,youtube.hr,proxy
 host-suffix,youtube.hu,proxy
+host-suffix,youtube.id,proxy
 host-suffix,youtube.ie,proxy
 host-suffix,youtube.in,proxy
 host-suffix,youtube.iq,proxy
@@ -8163,6 +8175,7 @@ host-suffix,youtube.jp,proxy
 host-suffix,youtube.kr,proxy
 host-suffix,youtube.kz,proxy
 host-suffix,youtube.la,proxy
+host-suffix,youtube.li,proxy
 host-suffix,youtube.lk,proxy
 host-suffix,youtube.lt,proxy
 host-suffix,youtube.lu,proxy
@@ -8204,6 +8217,7 @@ host-suffix,youtube.ua,proxy
 host-suffix,youtube.ug,proxy
 host-suffix,youtube.uy,proxy
 host-suffix,youtube.vn,proxy
+host-suffix,youtubebrandcast.com,proxy
 host-suffix,youtubecisco.com,proxy
 host-suffix,youtubeeducation.com,proxy
 host-suffix,youtubefanfest.com,proxy
@@ -8216,6 +8230,8 @@ host-suffix,youtubego.id,proxy
 host-suffix,youtubego.in,proxy
 host-suffix,youtubekids.com,proxy
 host-suffix,youtubemobilesupport.com,proxy
+host-suffix,youtubemusic.com,proxy
+host-suffix,youtubetv.com,proxy
 host-suffix,ypncdn.com,proxy
 host-suffix,ysm.yahoo.com,proxy
 host-suffix,yt.be,proxy
