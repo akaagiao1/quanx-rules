@@ -8,7 +8,6 @@ host,browser-intake-datadoghq.com,proxy
 host,copilot-telemetry-service.githubusercontent.com,proxy
 host,copilot-telemetry.githubusercontent.com,proxy
 host,crashlyticsreports-pa.googleapis.com,proxy
-host,dc.applicationinsights.azure.com,proxy
 host,dc.services.visualstudio.com,proxy
 host,disney.my.sentry.io,proxy
 host,error-tracking.megamarket.tech,proxy
@@ -17,7 +16,6 @@ host,firebaselogging-pa.googleapis.com,proxy
 host,firebaselogging.googleapis.com,proxy
 host,incoming-telemetry.thunderbird.net,proxy
 host,incoming.telemetry.mozilla.org,proxy
-host,live.applicationinsights.azure.com,proxy
 host,log-sdk.gifshow.com,proxy
 host,log.strm.yandex.ru,proxy
 host,log3-applog-hl.fqnovel.com,proxy
@@ -63,6 +61,8 @@ host,stats.dev.telega.info,proxy
 host,stats.rustore.ru,proxy
 host,stats.telega.info,proxy
 host,stats.vk-portal.net,proxy
+host,stats.wordpress.com,proxy
+host,stats.wp.com,proxy
 host,tracing-http.megamarket.tech,proxy
 host,update.crashlytics.com,proxy
 host,web-analytics.wildberries.ru,proxy
@@ -88,8 +88,10 @@ host-suffix,alog.umeng.com,proxy
 host-suffix,alog.umengcloud.com,proxy
 host-suffix,alogs.umeng.com,proxy
 host-suffix,alogus.umeng.com,proxy
+host-suffix,analytics-sg.tiktok.com,proxy
 host-suffix,analytics.163.com,proxy
 host-suffix,analytics.cloud.unity3d.com,proxy
+host-suffix,analytics.tiktok.com,proxy
 host-suffix,analytics.vpc.duolingo.com,proxy
 host-suffix,api-secure.amplitude.com,proxy
 host-suffix,api-secure.eu.amplitude.com,proxy
@@ -98,6 +100,7 @@ host-suffix,api-sr.eu.amplitude.com,proxy
 host-suffix,api.amplitude.com,proxy
 host-suffix,api.eu.amplitude.com,proxy
 host-suffix,api2.amplitude.com,proxy
+host-suffix,applicationinsights.azure.com,proxy
 host-suffix,applicationinsights.io,proxy
 host-suffix,applicationinsights.net,proxy
 host-suffix,applogcdn.com,proxy
@@ -159,7 +162,6 @@ host-suffix,h-adashx.ut.youku.com,proxy
 host-suffix,h-adashx4yt.ut.taobao.com,proxy
 host-suffix,htrace.wetvinfo.com,proxy
 host-suffix,ifacelog.iqiyi.com,proxy
-host-suffix,in.applicationinsights.azure.com,proxy
 host-suffix,insights-collector.gog.com,proxy
 host-suffix,lab.amplitude.com,proxy
 host-suffix,lab.eu.amplitude.com,proxy

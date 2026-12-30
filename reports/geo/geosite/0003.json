@@ -1,5 +1,55 @@
 [
   {
+    "path": "rules/geo/geosite/xvideos.list",
+    "rules": 5,
+    "sha256": "7ed923e18734331b39b77e805b9bc87cf505580b1bdda02d7fe4f0a6e97ec884",
+    "source": "geo/geosite/xvideos.json",
+    "source_entries": 5,
+    "source_sha256": "afefac35d0e356adab5ebca5d373f42ed1832aba92f3612e6fdc315ea5b3b4b8",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/yadro.list",
+    "rules": 2,
+    "sha256": "e7cd6658f331c6cd94fa392cf386337b36f045b28a9d614617748879304812f5",
+    "source": "geo/geosite/yadro.json",
+    "source_entries": 2,
+    "source_sha256": "5ec362d9013aba20e189f9ab25fc4a09a84ca4247f33f827ef361a4d4416ebda",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/yahoo.list",
+    "rules": 178,
+    "sha256": "9d76df367203d4c5d1b8c3d55efd27b5069f04c55c3a731cbda0aab1dd0ac8a6",
+    "source": "geo/geosite/yahoo.json",
+    "source_entries": 178,
+    "source_sha256": "158b39bf3a5ae667f9a8ded4305faf29c4a20e90ce9cd2f0dbbbba789fedc73e",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/yahoo@ads.list",
+    "rules": 3,
+    "sha256": "dd92e3ec08b7ca5f6a1e176f39833b5bb6eb680b95bacfea5a63e83e7035cbac",
+    "source": "geo/geosite/yahoo@ads.json",
+    "source_entries": 3,
+    "source_sha256": "13fb15a9bdcce9fa4cd2e4ff1d907265019b5cacad2b66917095398d149b4517",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/yahoo@cn.list",
+    "rules": 2,
+    "sha256": "1f09b0e7229bd43c60e7e47b501502822cad716d373d42a8f1ab4b3d9be8af06",
+    "source": "geo/geosite/yahoo@cn.json",
+    "source_entries": 2,
+    "source_sha256": "5892ce8d7073cd938449d93129db6f5d8eae697d5de956ca71a2d48313c04e58",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
     "path": "rules/geo/geosite/yandex.list",
     "rules": 155,
     "sha256": "afd09b714e2a71a025289ed03883c5cb3437196d93b50693e8cdf2e0f6ca6e4f",

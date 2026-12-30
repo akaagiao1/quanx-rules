@@ -10,6 +10,7 @@ host,adblogger.vk.com,proxy
 host,adblogger.vk.ru,proxy
 host,adeventtracker.spotify.com,proxy
 host,adfstat.yandex.ru,proxy
+host,ads-api.twitter.com,proxy
 host,ads-gate.wildberries.ru,proxy
 host,ads-img.mozilla.org,proxy
 host,ads-integration.rustore.ru,proxy
@@ -83,7 +84,6 @@ host,click.rustore.ru,proxy
 host,copilot-telemetry-service.githubusercontent.com,proxy
 host,copilot-telemetry.githubusercontent.com,proxy
 host,crashlyticsreports-pa.googleapis.com,proxy
-host,dc.applicationinsights.azure.com,proxy
 host,dc.services.visualstudio.com,proxy
 host,disney.my.sentry.io,proxy
 host,error-tracking.megamarket.tech,proxy
@@ -94,7 +94,6 @@ host,google-analytics-suite.ozon.ru,proxy
 host,incoming-telemetry.thunderbird.net,proxy
 host,incoming.telemetry.mozilla.org,proxy
 host,informer.yandex.ru,proxy
-host,live.applicationinsights.azure.com,proxy
 host,log-sdk.gifshow.com,proxy
 host,log.strm.yandex.ru,proxy
 host,log3-applog-hl.fqnovel.com,proxy
@@ -159,6 +158,8 @@ host,stats.dev.telega.info,proxy
 host,stats.rustore.ru,proxy
 host,stats.telega.info,proxy
 host,stats.vk-portal.net,proxy
+host,stats.wordpress.com,proxy
+host,stats.wp.com,proxy
 host,t.mail.ru,proxy
 host,target.vk.com,proxy
 host,top-staging.mail.ru,proxy
@@ -259,8 +260,10 @@ host-suffix,adpm.app.qq.com,proxy
 host-suffix,ads-api-o.api.leiniao.com,proxy
 host-suffix,ads-api-t.my7v.com,proxy
 host-suffix,ads-api.duolingo.com,proxy
+host-suffix,ads-api.tiktok.com,proxy
 host-suffix,ads-o.res.leiniao.com,proxy
 host-suffix,ads-pixiv.net,proxy
+host-suffix,ads-sg.tiktok.com,proxy
 host-suffix,ads-twitter.com,proxy
 host-suffix,ads-union.jd.com,proxy
 host-suffix,ads-uo.api.leiniao.com,proxy
@@ -273,6 +276,7 @@ host-suffix,ads.sber.ru,proxy
 host-suffix,ads.service.kugou.com,proxy
 host-suffix,ads.sina.com,proxy
 host-suffix,ads.sohu.com,proxy
+host-suffix,ads.tiktok.com,proxy
 host-suffix,ads.trafficjunky.net,proxy
 host-suffix,ads.uc.cn,proxy
 host-suffix,ads.union.jd.com,proxy
@@ -348,6 +352,7 @@ host-suffix,amazon-adsystem.com,proxy
 host-suffix,an.yandex.ru,proxy
 host-suffix,analytics-alv.google.com,proxy
 host-suffix,analytics-data.io,proxy
+host-suffix,analytics-sg.tiktok.com,proxy
 host-suffix,analytics.163.com,proxy
 host-suffix,analytics.cloud.unity3d.com,proxy
 host-suffix,analytics.facebook.com,proxy
@@ -369,6 +374,7 @@ host-suffix,app-analytics-services.com,proxy
 host-suffix,app-measurement-cn.com,proxy
 host-suffix,app-measurement.com,proxy
 host-suffix,apple.www.letv.com,proxy
+host-suffix,applicationinsights.azure.com,proxy
 host-suffix,applicationinsights.io,proxy
 host-suffix,applicationinsights.net,proxy
 host-suffix,applogcdn.com,proxy
@@ -378,6 +384,7 @@ host-suffix,appmetrica.yandex.com,proxy
 host-suffix,appmetrica.yandex.net,proxy
 host-suffix,appmetrica.yandex.ru,proxy
 host-suffix,appmetrica.yango.com,proxy
+host-suffix,appsflyer.com,proxy
 host-suffix,appsflyersdk.com,proxy
 host-suffix,apptracer.ru,proxy
 host-suffix,ar.umeng.com,proxy
@@ -412,6 +419,7 @@ host-suffix,browser.events.data.msn.com,proxy
 host-suffix,bs.yandex.ru,proxy
 host-suffix,btrace.qq.com,proxy
 host-suffix,bugly.qq.com,proxy
+host-suffix,bugsnag.com,proxy
 host-suffix,byteadverts.com,proxy
 host-suffix,bzclk.baidu.com,proxy
 host-suffix,c-adash.m.taobao.com,proxy
@@ -469,6 +477,7 @@ host-suffix,data.mistat.india.xiaomi.com,proxy
 host-suffix,data.mistat.intl.xiaomi.com,proxy
 host-suffix,data.mistat.rus.xiaomi.com,proxy
 host-suffix,data.mistat.xiaomi.com,proxy
+host-suffix,datayi.cn,proxy
 host-suffix,dc-conf-o.api.leiniao.com,proxy
 host-suffix,dc-conf-t.api.leiniao.com,proxy
 host-suffix,dc-o.api.leiniao.com,proxy
@@ -521,6 +530,7 @@ host-suffix,flurry.com,proxy
 host-suffix,fourier.taobao.com,proxy
 host-suffix,fout.jp,proxy
 host-suffix,fpb.sohu.com,proxy
+host-suffix,freshmarketer.com,proxy
 host-suffix,g.163.com,proxy
 host-suffix,g.click.taobao.com,proxy
 host-suffix,g.mindbox.ru,proxy
@@ -529,7 +539,10 @@ host-suffix,g3.letv.com,proxy
 host-suffix,gdt.qq.com,proxy
 host-suffix,gdtimg.com,proxy
 host-suffix,gemini.yahoo.com,proxy
+host-suffix,getsentry.com,proxy
 host-suffix,gia.jd.com,proxy
+host-suffix,gio.ren,proxy
+host-suffix,giocdn.com,proxy
 host-suffix,gmossp-sp.jp,proxy
 host-suffix,go2.global,proxy
 host-suffix,google-analytics-cn.com,proxy
@@ -556,6 +569,9 @@ host-suffix,googlevads-cn.com,proxy
 host-suffix,gozendata.com,proxy
 host-suffix,graph-fallback.instagram.com,proxy
 host-suffix,graph.instagram.com,proxy
+host-suffix,growin.cn,proxy
+host-suffix,growingio.cn,proxy
+host-suffix,growingio.com,proxy
 host-suffix,gs.amplitude.com,proxy
 host-suffix,gs.eu.amplitude.com,proxy
 host-suffix,guanggaoad.youku.com,proxy
@@ -569,6 +585,7 @@ host-suffix,h2tcbox.baidu.com,proxy
 host-suffix,hao123union.baidu.com,proxy
 host-suffix,hm.baidu.com,proxy
 host-suffix,hmma.baidu.com,proxy
+host-suffix,hotjar.com,proxy
 host-suffix,hq-tracking.qq.com,proxy
 host-suffix,htrace.wetvinfo.com,proxy
 host-suffix,hubcloud.com.cn,proxy
@@ -592,7 +609,6 @@ host-suffix,imglnkd.com,proxy
 host-suffix,imgstat.baidu.com,proxy
 host-suffix,imp.go.sohu.com,proxy
 host-suffix,impact-ad.jp,proxy
-host-suffix,in.applicationinsights.azure.com,proxy
 host-suffix,inner-active.mobi,proxy
 host-suffix,innovid.com,proxy
 host-suffix,insights-collector.gog.com,proxy
@@ -640,6 +656,7 @@ host-suffix,lqc006.com,proxy
 host-suffix,lstat.youku.com,proxy
 host-suffix,lu.sogou.com,proxy
 host-suffix,lu.sogoucdn.com,proxy
+host-suffix,luckyorange.com,proxy
 host-suffix,m-adash.m.taobao.com,proxy
 host-suffix,m.aty.sohu.com,proxy
 host-suffix,mail-ads.google.com,proxy
@@ -677,6 +694,7 @@ host-suffix,monitor.music.qq.com,proxy
 host-suffix,monitor.uu.qq.com,proxy
 host-suffix,mopub.com,proxy
 host-suffix,mountain.zhidao.baidu.com,proxy
+host-suffix,mouseflow.com,proxy
 host-suffix,mpush.qq.com,proxy
 host-suffix,ms.dzen.ru,proxy
 host-suffix,ms.vk.com,proxy
@@ -780,9 +798,16 @@ host-suffix,sbeacon.sina.com.cn,proxy
 host-suffix,sbermarketing.ru,proxy
 host-suffix,sclick.baidu.com,proxy
 host-suffix,sdkclick.mobile.sina.cn,proxy
+host-suffix,segment.com,proxy
+host-suffix,segment.io,proxy
+host-suffix,segmenthub.com,proxy
+host-suffix,segmentify.com,proxy
 host-suffix,sensors.umetrip.com.cn,proxy
+host-suffix,sentry-cdn.com,proxy
 host-suffix,sentry.d.mi.com,proxy
 host-suffix,sentry.d.xiaomi.net,proxy
+host-suffix,sentry.dev,proxy
+host-suffix,sentry.io,proxy
 host-suffix,sentry.music.163.com,proxy
 host-suffix,serving-sys.com,proxy
 host-suffix,sf3-ttcdn-tos.pstatp.com,proxy
@@ -804,7 +829,6 @@ host-suffix,ssp.api.tappx.com,proxy
 host-suffix,stat.m.jd.com,proxy
 host-suffix,stat.y.qq.com,proxy
 host-suffix,stat.youku.com,proxy
-host-suffix,static.hotjar.com,proxy
 host-suffix,static.javhd.com,proxy
 host-suffix,static.sensorsdata.cn,proxy
 host-suffix,statis.api.3g.youku.com,proxy

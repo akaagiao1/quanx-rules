@@ -4,14 +4,12 @@ host,analytics.mobile.yandex.net,proxy
 host,copilot-telemetry-service.githubusercontent.com,proxy
 host,copilot-telemetry.githubusercontent.com,proxy
 host,crashlyticsreports-pa.googleapis.com,proxy
-host,dc.applicationinsights.azure.com,proxy
 host,dc.services.visualstudio.com,proxy
 host,firebase-settings.crashlytics.com,proxy
 host,firebaselogging-pa.googleapis.com,proxy
 host,firebaselogging.googleapis.com,proxy
 host,incoming-telemetry.thunderbird.net,proxy
 host,incoming.telemetry.mozilla.org,proxy
-host,live.applicationinsights.azure.com,proxy
 host,log.strm.yandex.ru,proxy
 host,mc.yandex.com,proxy
 host,mc.yandex.net,proxy
@@ -35,6 +33,7 @@ host,stats.vk-portal.net,proxy
 host,update.crashlytics.com,proxy
 host-suffix,adobestats.io,proxy
 host-suffix,analytics.vpc.duolingo.com,proxy
+host-suffix,applicationinsights.azure.com,proxy
 host-suffix,applicationinsights.io,proxy
 host-suffix,applicationinsights.net,proxy
 host-suffix,appmetrica.yandex.com,proxy
@@ -49,7 +48,6 @@ host-suffix,cafe.github.com,proxy
 host-suffix,collector.github.com,proxy
 host-suffix,counter.yandex.ru,proxy
 host-suffix,data.microsoft.com,proxy
-host-suffix,in.applicationinsights.azure.com,proxy
 host-suffix,log.dzen.ru,proxy
 host-suffix,mc.yandex.ru,proxy
 host-suffix,metrics.duolingo.com,proxy

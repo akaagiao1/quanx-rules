@@ -2,8 +2,6 @@
 # Unsupported entries: 0; see reports/
 host,azure.microsoft.com,proxy
 host,azuremarketplace.microsoft.com,proxy
-host,dc.applicationinsights.azure.com,proxy
-host,live.applicationinsights.azure.com,proxy
 host-suffix,21vbc.com,proxy
 host-suffix,21vbluecloud.com,proxy
 host-suffix,21vbluecloud.net,proxy
@@ -11,6 +9,7 @@ host-suffix,aadrm.cn,proxy
 host-suffix,aadrm.com,proxy
 host-suffix,aggresmart.com,proxy
 host-suffix,apihub-internal.cn,proxy
+host-suffix,applicationinsights.azure.com,proxy
 host-suffix,appserviceenvironment.cn,proxy
 host-suffix,azchcdna.com,proxy
 host-suffix,azchcdnb.com,proxy
@@ -78,6 +77,7 @@ host-suffix,azurecosmosdb.info,proxy
 host-suffix,azurecosmosdb.net,proxy
 host-suffix,azurecr-test.cn,proxy
 host-suffix,azurecr.cn,proxy
+host-suffix,azurecr.io,proxy
 host-suffix,azuredatabricks.net,proxy
 host-suffix,azuredevopslaunch.com,proxy
 host-suffix,azuredigitaltwin.com,proxy
@@ -120,7 +120,7 @@ host-suffix,cosmosdb.net,proxy
 host-suffix,devopsms.com,proxy
 host-suffix,gotcosmos.com,proxy
 host-suffix,hdinsightservices.cn,proxy
-host-suffix,in.applicationinsights.azure.com,proxy
+host-suffix,int-azure-api.net,proxy
 host-suffix,management-azure-devices-int.net,proxy
 host-suffix,management-azure-devices-provisioning.cn,proxy
 host-suffix,management-azure-devices.cn,proxy
