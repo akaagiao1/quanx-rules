@@ -952,7 +952,10 @@ ip6-cidr,2605:ba00:3108::/45,proxy
 ip6-cidr,2605:ba00:3110::/44,proxy
 ip6-cidr,2605:ba00:3120::/43,proxy
 ip6-cidr,2605:ba00:3200::/44,proxy
-ip6-cidr,2605:ba00:3210::/48,proxy
+ip6-cidr,2605:ba00:3210:1000::/53,proxy
+ip6-cidr,2605:ba00:3210:1800::/54,proxy
+ip6-cidr,2605:ba00:3210:1c00::/55,proxy
+ip6-cidr,2605:ba00:3210::/52,proxy
 ip6-cidr,2605:ba00:3218::/45,proxy
 ip6-cidr,2605:ba00:3220::/43,proxy
 ip6-cidr,2605:ba00:4100::/44,proxy
