@@ -51,11 +51,11 @@
   },
   {
     "path": "rules/geo/geosite/iflytek.list",
-    "rules": 11,
-    "sha256": "455480af48d7a811f6b69d90441d832573a47adbcff79e71a1c420af03af4b01",
+    "rules": 23,
+    "sha256": "4a5180aab646c77ff8a1d616a712e9ca907d35c641e7ae4f701de6543c2cdeea",
     "source": "geo/geosite/iflytek.json",
-    "source_entries": 11,
-    "source_sha256": "629e7467685d94ca170fd9e0a3bceab249a54aeec372a859072702b7e5274a4d",
+    "source_entries": 23,
+    "source_sha256": "a6f308ae500085a0ac12e977897647a3b39718e04cee65fa2bf1d544d1eec7f3",
     "status": "supported",
     "unsupported": []
   },
@@ -992,6 +992,16 @@
     "source": "geo/geosite/kindle@cn.json",
     "source_entries": 3,
     "source_sha256": "34202a50e9137c53b52551433fb82d9adf89bc45fe04cb8e42a4f2f9c8337693",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/kingdee.list",
+    "rules": 14,
+    "sha256": "3df08225d60d97094d50baab5dedd983136826fb1a044025402a9091038a94af",
+    "source": "geo/geosite/kingdee.json",
+    "source_entries": 14,
+    "source_sha256": "ae3ef3308f197441af3ac24a26ce5a3c47fbbbbad50a766994475b1e548ed401",
     "status": "supported",
     "unsupported": []
   },
@@ -2263,11 +2273,11 @@
   },
   {
     "path": "rules/geo/geosite/meituan.list",
-    "rules": 19,
-    "sha256": "d6ea05b9f269b49c87a907081ea41d6e0e6347e22e323c1b61f2cedf08e84bc6",
+    "rules": 21,
+    "sha256": "ab80d1b368dc27a68d0a4a28c712ad75df8c79fe2df4acf20fc1c9c13cdd9572",
     "source": "geo/geosite/meituan.json",
-    "source_entries": 19,
-    "source_sha256": "4a6aa9b07818bb024cb36a6ea6c27c997f11875d4ad1b74fd8a9745dcb27868c",
+    "source_entries": 21,
+    "source_sha256": "b7dfd5852b8fa385b8ab2af96914f226ab6ebb967f19c07442552443bda35eaf",
     "status": "supported",
     "unsupported": []
   },
@@ -3417,6 +3427,16 @@
     "source": "geo/geosite/nexusmods.json",
     "source_entries": 2,
     "source_sha256": "e30cd4c2d5c1e7f279427a0d16c6c5f1b7493f1b3856828d571174dfd3c69da1",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
+    "path": "rules/geo/geosite/nfnews.list",
+    "rules": 7,
+    "sha256": "619cf5957e99b7dd1e14cea9b779c3eb7e78b8b1657f3599b9b93efdb8ed617f",
+    "source": "geo/geosite/nfnews.json",
+    "source_entries": 7,
+    "source_sha256": "7edbe48c0ef5b1b228d188e0b074ffa63bf981edf4f02a066d6ad0ac65952895",
     "status": "supported",
     "unsupported": []
   },
@@ -6301,11 +6321,11 @@
   },
   {
     "path": "rules/geo/geosite/sina.list",
-    "rules": 58,
-    "sha256": "06b30598df47e140363a434d68c0690fd510b0e561d502f244956de856e98b13",
+    "rules": 59,
+    "sha256": "6c5711cc58b6a928151dc7d700b116495922f5a1772ade9d6b0fe6bcbd9de7d0",
     "source": "geo/geosite/sina.json",
-    "source_entries": 58,
-    "source_sha256": "5c249762fbc3aea6a5204c394a63d1e115f78584702558ca3aa82214ea4d582b",
+    "source_entries": 59,
+    "source_sha256": "a271964c797dd0fd9c6d7dc93af1b60b2af5fe45aa56e57ed1c516b3169cf94b",
     "status": "supported",
     "unsupported": []
   },
@@ -7672,11 +7692,11 @@
   },
   {
     "path": "rules/geo/geosite/tencent.list",
-    "rules": 691,
-    "sha256": "be36ed4d111205b91ee5a5fed1302a6d75eb103e0c6ac7fcb5a0e177ed5ae9d5",
+    "rules": 697,
+    "sha256": "48e011c34c7f26f2d21f98478d86c35a0d9f06c36293ded664aca302d18b9b20",
     "source": "geo/geosite/tencent.json",
-    "source_entries": 691,
-    "source_sha256": "5b00654545f1cc413a7f2fe91f67b761c89918072afa9db562b5d0ee2fbae013",
+    "source_entries": 697,
+    "source_sha256": "a7567f6ad8c5c786f79c0b906465f952794b9eb432c17e655c052da70bfd4e77",
     "status": "supported",
     "unsupported": []
   },
@@ -8193,10 +8213,10 @@
   {
     "path": "rules/geo/geosite/tracker.list",
     "rules": 242,
-    "sha256": "e8d4362627c91e1b6bfb73572c7b49d5c169816dd8c2017df88b1d8a10d5a017",
+    "sha256": "1b73382e233d18cdf10fd2f04b4b15d5c72ef11cb27c6959b217cc3746b33181",
     "source": "geo/geosite/tracker.json",
     "source_entries": 242,
-    "source_sha256": "fc8155a91947b8bd10694c2663e4facdffe8737b74c8cc559c6ecc41c7422c58",
+    "source_sha256": "336300fb19e3cbda584e6c7162539193b977ca904ba96fa3806babc0b4a93776",
     "status": "supported",
     "unsupported": []
   },
@@ -9974,21 +9994,21 @@
   },
   {
     "path": "rules/geo/geosite/xiaomi.list",
-    "rules": 72,
-    "sha256": "e76391eeb677938dc75fc36df16eabf1949be9163c24d874e968c2bdcb7033d7",
+    "rules": 75,
+    "sha256": "3cfec40a02a3a5aafe39c7e097ac3e9c7b2fb95d1fdbd2b39b1ee2070c172be0",
     "source": "geo/geosite/xiaomi.json",
-    "source_entries": 72,
-    "source_sha256": "df7c86777faf93913f18100771c3d91424c365788115a307f676b70100cf65ba",
+    "source_entries": 75,
+    "source_sha256": "76bda8f5c83dacc38ec810812f9620c9287e2ff6cedb7bfb50985082932027ec",
     "status": "supported",
     "unsupported": []
   },
   {
     "path": "rules/geo/geosite/xiaomi@!cn.list",
-    "rules": 2,
-    "sha256": "d5328e5f4964def7cf23b0f52f2ac9c42f5eaa990d6a17d51056a94da9ce973e",
+    "rules": 3,
+    "sha256": "0280c36b97d007b9d132353b8db436064958096fa4dc0360e8a6161ae5f1bf84",
     "source": "geo/geosite/xiaomi@!cn.json",
-    "source_entries": 2,
-    "source_sha256": "471d0ecb5381c79b32976a86fc90df3b0c996d392130ce334d552651e0b6660e",
+    "source_entries": 3,
+    "source_sha256": "edf0c7bddd8d2b9f505f83a29564b387971a42d7327d56e0b9c1d29a25df222c",
     "status": "supported",
     "unsupported": []
   },
@@ -10063,6 +10083,16 @@
     "unsupported": []
   },
   {
+    "path": "rules/geo/geosite/xinhua.list",
+    "rules": 9,
+    "sha256": "7b87fcfa06a0fca9b62a95f1acd4118f7f3ad0365bf98ec706c28595c7e243e2",
+    "source": "geo/geosite/xinhua.json",
+    "source_entries": 9,
+    "source_sha256": "d5249f28f5fa932075f12326a746227c1bc41e9a9f0e29fb8a2fb1a1f46da11c",
+    "status": "supported",
+    "unsupported": []
+  },
+  {
     "path": "rules/geo/geosite/xnxx.list",
     "rules": 5,
     "sha256": "7a1bbb9dcfebb35b10f135dc412096019056593dd3662fbcb78b9905252117dc",
@@ -10079,36 +10109,6 @@
     "source": "geo/geosite/xtom.json",
     "source_entries": 12,
     "source_sha256": "4215a3d3ef92276b44665b57653386c61fe286e67e7e670b486e5c211cdef8ec",
-    "status": "supported",
-    "unsupported": []
-  },
-  {
-    "path": "rules/geo/geosite/xueersi.list",
-    "rules": 15,
-    "sha256": "244572954cd488cc08236e6576aa66e08eddea3142c982fdeceb9d1c5189ad5d",
-    "source": "geo/geosite/xueersi.json",
-    "source_entries": 15,
-    "source_sha256": "8127a67edd5e17e0405728809d24956f01cf6e538ea09700d3f5f3f367b07bdf",
-    "status": "supported",
-    "unsupported": []
-  },
-  {
-    "path": "rules/geo/geosite/xueqiu.list",
-    "rules": 5,
-    "sha256": "47ee03c87e868696bef0346ecef98e4428f23d810e5ec877bc91a5ff7c253353",
-    "source": "geo/geosite/xueqiu.json",
-    "source_entries": 5,
-    "source_sha256": "9f64546cbb7e40f071654eb8d45a97c1a19cffd46ef22e2f375b5236cf4e4160",
-    "status": "supported",
-    "unsupported": []
-  },
-  {
-    "path": "rules/geo/geosite/xunlei.list",
-    "rules": 13,
-    "sha256": "15c011a550b092542a42561488e5b1df6a071a81f68ae66a54c00c5b7f347512",
-    "source": "geo/geosite/xunlei.json",
-    "source_entries": 13,
-    "source_sha256": "4a6f4a5d9ebba412c0673f3cfa609f50868691fce70375ac62276bdba4adf730",
     "status": "supported",
     "unsupported": []
   }

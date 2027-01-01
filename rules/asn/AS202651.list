@@ -1,8 +1,7 @@
 # Source: MetaCubeX/meta-rules-dat/sing/asn/AS202651.json
 # Unsupported entries: 0; see reports/
 ip-cidr,151.246.137.0/24,proxy
-ip-cidr,151.246.140.0/23,proxy
-ip-cidr,151.246.142.0/24,proxy
+ip-cidr,151.246.140.0/22,proxy
 ip-cidr,176.105.236.0/24,proxy
 ip-cidr,193.219.112.0/24,proxy
 ip-cidr,195.7.8.0/24,proxy
@@ -13,3 +12,4 @@ ip-cidr,45.146.14.0/23,proxy
 ip-cidr,5.253.68.0/22,proxy
 ip-cidr,91.192.6.0/24,proxy
 ip-cidr,92.119.63.0/24,proxy
+ip6-cidr,2a0e:be47:ffff::/48,proxy
